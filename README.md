@@ -6,7 +6,7 @@
 
 <a href="https://www.youtube.com/watch?v=yjzFlIbPBMY"><img src="docs/assets/video_thumbnail.jpg" alt="Demo video (3 min 24 s)" width="420"></a>
 
-**▶ [Watch the demo on YouTube (3 min 24 s)](https://www.youtube.com/watch?v=yjzFlIbPBMY)**: the real application and a real n8n run. The demonstration features real application interactions, a live n8n workflow execution, and AI-assisted narration using the author's own voice.
+**▶ [Watch the demo on YouTube (3 min 24 s)](https://www.youtube.com/watch?v=yjzFlIbPBMY)** — Featuring real application interactions, a live n8n workflow execution, and AI-generated narration using the author's own voice.
 
 ### At a glance
 - **Answers from the help center:** the model drafts answers as short *claims*, each linked to a verbatim quote from a help-center article or the customer's own record.
@@ -151,7 +151,7 @@ All screens use synthetic data.
 2. The configuration was **frozen**: 45 files (code, data, knowledge base, evaluation scripts, lock file) and the model digests were hashed in [`evidence/level2/config_freeze.json`](evidence/level2/config_freeze.json). The run script refuses to start if anything differs.
 3. **62 held-out cases** The held-out evaluation dataset comprises 62 synthetic cases covering English, Arabic, and code-switched inquiries, including 16 sensitive requests. The cases were generated through two separate AI-assisted processes and were not inspected before the system configuration was frozen.
 4. One execution, no reruns. A deterministic keyword/BM25 router ran on the same cases.
-5. All generated claims and customer-facing responses were assessed through a separate AI-assisted grading process using ChatGPT. No external human expert validation was conducted.This is AI-assisted grading; no human or external expert validated the results. Intervals are Wilson 95%; paired comparisons use exact McNemar tests.
+5. All generated claims and customer-facing responses were assessed through a separate AI-assisted grading process using ChatGPT. No human expert independently validated the results. Confidence intervals are calculated using the Wilson method at 95%, and paired comparisons use exact McNemar tests.
 
 **Results** ([full report](FINAL_HELDOUT_REPORT.md), [failure analysis](docs/HELDOUT_FAILURE_ANALYSIS.md), [raw evidence](evidence/final_eval/)):
 
@@ -174,7 +174,7 @@ All screens use synthetic data.
 
 **What this shows.** The system recognized requests and found the right articles much more reliably than keywords, especially in Arabic, and it kept every sensitive request with a person in this sample. The price is low automation: conservative rules and verifier rejections of correct Arabic answers sent many answerable questions to people. Zero unsupported claims out of 12 sent is encouraging but still allows a true rate of up to about 24%. It does not show that hallucination is eliminated.
 
-**Limits of the evaluation.** The cases are synthetic and AI-written, and 62 cases give wide intervals. There was a single grader, who had seen the development material, and one case author also built the system, so the evaluation is not fully blind. The verifier uses the same model as the generator, and everything ran on one machine.
+**Limits of the evaluation.** The dataset consists of synthetic, AI-generated cases, and the sample size of 62 results in wide confidence intervals. The evaluation used a single AI-assisted grader with prior exposure to development materials, and there was overlap between the AI tools used for system development and case generation. Consequently, the evaluation was not fully blind. The verifier uses the same model as the generator, and all experiments were conducted on a single machine.
 
 ## 8. Limitations
 - **Prototype scope:** roles and sign-in are simulated, there are no real channels (email, chat, WhatsApp, CRM), and it is not deployed or hardened for production.
