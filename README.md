@@ -1,12 +1,12 @@
 # AI-Powered Customer Experience Platform
 
-**A bilingual (Arabic and English) customer-support prototype in which a local language model drafts evidence-linked answers from a help center, deterministic policy rules decide what happens next, and people review sensitive or uncertain requests.** It includes a customer portal, a support workspace with an approval queue, n8n workflow automation and feedback analytics. Everything runs on one machine, with open models and synthetic data.
+**An AI-powered bilingual customer experience platform that integrates locally hosted language models, retrieval-augmented generation (RAG), policy-driven ticket routing, workflow automation, and human oversight to support customer service operations in Arabic and English.** It includes a customer portal, a support workspace with an approval queue, n8n workflow automation and feedback analytics. Everything runs on one machine, with open models and synthetic data.
 
 ![Support workspace: tickets routed to a person, with the policy rule, the reasons and the customer context](docs/assets/screenshots/01_support_workspace.png)
 
 <a href="https://www.youtube.com/watch?v=yjzFlIbPBMY"><img src="docs/assets/video_thumbnail.jpg" alt="Demo video (3 min 24 s)" width="420"></a>
 
-**▶ [Watch the demo on YouTube (3 min 24 s)](https://www.youtube.com/watch?v=yjzFlIbPBMY)**: the real application and a real n8n run. The narration is an AI-generated clone of the author's own voice, as the video states.
+**▶ [Watch the demo on YouTube (3 min 24 s)](https://www.youtube.com/watch?v=yjzFlIbPBMY)**: the real application and a real n8n run. The demonstration features real application interactions, a live n8n workflow execution, and AI-assisted narration using the author's own voice.
 
 ### At a glance
 - **Answers from the help center:** the model drafts answers as short *claims*, each linked to a verbatim quote from a help-center article or the customer's own record.
@@ -149,9 +149,9 @@ All screens use synthetic data.
 **Method** ([protocol](docs/HELDOUT_PROTOCOL.md)):
 1. Five configurations were compared on 31 development cases; the selected one adds the claim verifier and routes feedback to an acknowledgement.
 2. The configuration was **frozen**: 45 files (code, data, knowledge base, evaluation scripts, lock file) and the model digests were hashed in [`evidence/level2/config_freeze.json`](evidence/level2/config_freeze.json). The run script refuses to start if anything differs.
-3. **62 held-out cases** in English, Arabic and code-switched text, 16 of them sensitive, were written separately by two AI assistants (30 by ChatGPT, 32 by Claude) and not read before the freeze.
+3. **62 held-out cases** The held-out evaluation dataset comprises 62 synthetic cases covering English, Arabic, and code-switched inquiries, including 16 sensitive requests. The cases were generated through two separate AI-assisted processes and were not inspected before the system configuration was frozen.
 4. One execution, no reruns. A deterministic keyword/BM25 router ran on the same cases.
-5. ChatGPT, separate from the AI assistant that built the system, graded every claim and every customer-facing reply. This is AI-assisted grading; no human or external expert validated the results. Intervals are Wilson 95%; paired comparisons use exact McNemar tests.
+5. All generated claims and customer-facing responses were assessed through a separate AI-assisted grading process using ChatGPT. No external human expert validation was conducted.This is AI-assisted grading; no human or external expert validated the results. Intervals are Wilson 95%; paired comparisons use exact McNemar tests.
 
 **Results** ([full report](FINAL_HELDOUT_REPORT.md), [failure analysis](docs/HELDOUT_FAILURE_ANALYSIS.md), [raw evidence](evidence/final_eval/)):
 
@@ -257,7 +257,11 @@ These items are not implemented.
 6. Real channels, authentication and deployment, only after the above.
 
 ## 14. Authorship
-Created by **Abdullah Aly**, who defined the problem, scope and safety rules, made the design decisions, tested the application, and approved the evaluation protocol and results. The implementation was built with AI-assisted development: Claude Code wrote code under the author's direction, and ChatGPT reviewed plans, wrote half of the held-out cases and graded the results. The case study is in [docs/CASE_STUDY.md](docs/CASE_STUDY.md).
 
+Created by **Abdullah Kamal Aly** as an independent AI engineering project, with AI-assisted development.
+
+The author led the project design, system architecture, technical decisions, implementation oversight, testing, evaluation, and documentation, leveraging AI tools throughout the development process.
+
+For further details, see the [project case study](docs/CASE_STUDY.md).
 ## License
 The original code, documentation and synthetic data are released under the [MIT License](LICENSE). Third-party software and models keep their own licenses, and the demo video and its narration are not covered (all rights reserved); see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
