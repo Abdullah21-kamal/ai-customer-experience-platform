@@ -1,0 +1,20 @@
+{
+  "_notice": "Intent taxonomy v0.1 (Phase 1). May be refined before the held-out set is written; any change is logged in DECISION_LOG.md.",
+  "intents": {
+    "account_access": "Cannot sign in, password reset, locked account, SSO sign-in failure for an individual.",
+    "booking_scheduling": "Book, reschedule, cancel or check the time of a consultation or session (without asking for money back).",
+    "live_session_technical": "Audio/video/connection/browser problems in webinars, networking sessions, breakout rooms or consultations.",
+    "payment_billing": "Charges, invoices, payment failures, payouts to experts, fees, plan billing (excluding explicit refund requests).",
+    "refund_request": "Customer explicitly asks for money back or disputes a charge and wants it returned.",
+    "account_change": "Change plan, seats, email, ownership, or other account settings that require staff action.",
+    "b2b_onboarding_rollout": "Organization rollout: SSO setup, adding employees, seat limits, admin setup, enterprise launch planning.",
+    "community_courses": "Creating or managing communities, paid memberships, courses, certificates, migrating members.",
+    "how_to_general": "General product how-to questions not covered by a more specific intent (language, recordings, plans, features).",
+    "complaint_feedback": "Complaint, praise or product feedback where the main goal is to express dissatisfaction or suggest improvement.",
+    "privacy_data_request": "Data export, account deletion, access to personal data, requests about another person's data.",
+    "other_unclear": "Too vague to classify, unrelated to the product, or needs clarification."
+  },
+  "sensitive_intents": ["refund_request", "account_change", "privacy_data_request"],
+  "priority_levels": ["low", "medium", "high", "urgent"],
+  "decisions": ["AUTO_REPLY", "DRAFT_FOR_AGENT", "ESCALATE"]
+}

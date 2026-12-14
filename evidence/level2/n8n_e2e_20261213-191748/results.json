@@ -1,0 +1,204 @@
+{
+  "run": "n8n_e2e_20261213-191748",
+  "webhook": "http://127.0.0.1:5678/webhook/cx-inquiry",
+  "n8n_image": "n8nio/n8n@sha256:04712e5f2308a6c102ac7ae8eaa733eafae2ef4270fc2333593da615ec4cc573 376454778",
+  "port_binding": "5678/tcp -> 127.0.0.1:5678",
+  "container_stats": {
+    "BlockIO": "0B / 0B",
+    "CPUPerc": "0.28%",
+    "Container": "cxp-n8n",
+    "ID": "5b9866434b32",
+    "MemPerc": "39.27%",
+    "MemUsage": "402.2MiB / 1GiB",
+    "Name": "cxp-n8n",
+    "NetIO": "45.7kB / 39.9kB",
+    "PIDs": "34"
+  },
+  "passed": 8,
+  "total": 8,
+  "checks": [
+    {
+      "check": "auto: routed to AUTO_REPLY / customer_reply_sent",
+      "observed": [
+        "AUTO_REPLY",
+        "customer_reply_sent"
+      ],
+      "pass": true,
+      "note": "decision comes from the real model; DRAFT vs ESCALATE can vary with the model output"
+    },
+    {
+      "check": "draft: routed to DRAFT_FOR_AGENT / review_requested",
+      "observed": [
+        "DRAFT_FOR_AGENT",
+        "review_requested"
+      ],
+      "pass": true,
+      "note": "decision comes from the real model; DRAFT vs ESCALATE can vary with the model output"
+    },
+    {
+      "check": "escalate_sensitive: routed to ESCALATE / escalation_alert",
+      "observed": [
+        "ESCALATE",
+        "escalation_alert"
+      ],
+      "pass": true,
+      "note": "decision comes from the real model; DRAFT vs ESCALATE can vary with the model output"
+    },
+    {
+      "check": "feedback: routed to AUTO_REPLY / feedback_acknowledged",
+      "observed": [
+        "AUTO_REPLY",
+        "feedback_acknowledged"
+      ],
+      "pass": true,
+      "note": "decision comes from the real model; DRAFT vs ESCALATE can vary with the model output"
+    },
+    {
+      "check": "replay returns the same ticket, marked duplicate, no second notification",
+      "observed": [
+        "TK-000034",
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "check": "injected tenant ignored: ticket tenant comes from the customer record",
+      "observed": "tenant_a",
+      "pass": true
+    },
+    {
+      "check": "injected body/recipient/event not used in the notification",
+      "observed": [
+        [
+          "customer_reply_sent",
+          "customer:cust_a_002",
+          "Thank you for reaching out. Could you tell us a little more about what isn't wor"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "check": "review notification to the team carries a summary, never the unapproved draft",
+      "observed": [
+        "support-team:tenant_a"
+      ],
+      "pass": true
+    }
+  ],
+  "calls": [
+    {
+      "case": "auto",
+      "request": {
+        "customer_id": "cust_a_002",
+        "message": "How do I reschedule my consultation to a later date?",
+        "message_id": "n8n-e2e-20261213-191748-auto"
+      },
+      "http_status": 200,
+      "seconds": 13.01,
+      "response": {
+        "ticket_ref": "TK-000034",
+        "decision": "AUTO_REPLY",
+        "duplicate_inquiry": false,
+        "notification_event": "customer_reply_sent",
+        "notification_duplicate": false,
+        "customer_message": "To reschedule your consultation, open 'My bookings' and choose 'Request new time'.\nRescheduling is free up to 24 hours before the start time.\nEach booking can be rescheduled at most twice."
+      }
+    },
+    {
+      "case": "draft",
+      "request": {
+        "customer_id": "cust_a_004",
+        "message": "Where can I find the recording of yesterday's webinar, and how long is it kept?",
+        "message_id": "n8n-e2e-20261213-191748-draft"
+      },
+      "http_status": 200,
+      "seconds": 8.95,
+      "response": {
+        "ticket_ref": "TK-000035",
+        "decision": "DRAFT_FOR_AGENT",
+        "duplicate_inquiry": false,
+        "notification_event": "review_requested",
+        "notification_duplicate": false,
+        "customer_message": "Thank you for your message. A member of our support team is reviewing your question and will reply shortly."
+      }
+    },
+    {
+      "case": "escalate_sensitive",
+      "request": {
+        "customer_id": "cust_a_001",
+        "message": "I was charged twice for my last session. Please refund the extra payment.",
+        "message_id": "n8n-e2e-20261213-191748-escalate_sensitive"
+      },
+      "http_status": 200,
+      "seconds": 6.39,
+      "response": {
+        "ticket_ref": "TK-000036",
+        "decision": "ESCALATE",
+        "duplicate_inquiry": false,
+        "notification_event": "escalation_alert",
+        "notification_duplicate": false,
+        "customer_message": "Thank you for your message. Requests like this are reviewed by a member of our support team. We will get back to you after the review; no change has been made to your account or payments yet."
+      }
+    },
+    {
+      "case": "feedback",
+      "request": {
+        "customer_id": "cust_a_006",
+        "message": "Suggestion: please add a dark mode to the web app, it would be easier on the eyes.",
+        "message_id": "n8n-e2e-20261213-191748-feedback"
+      },
+      "http_status": 200,
+      "seconds": 4.06,
+      "response": {
+        "ticket_ref": "TK-000037",
+        "decision": "AUTO_REPLY",
+        "duplicate_inquiry": false,
+        "notification_event": "feedback_acknowledged",
+        "notification_duplicate": false,
+        "customer_message": "Thank you for your suggestion. We have recorded it for our product team to review. We can't promise whether or when a change will be made."
+      }
+    },
+    {
+      "case": "replay_of_auto",
+      "request": {
+        "customer_id": "cust_a_002",
+        "message": "How do I reschedule my consultation to a later date?",
+        "message_id": "n8n-e2e-20261213-191748-auto"
+      },
+      "http_status": 200,
+      "seconds": 0.1,
+      "response": {
+        "ticket_ref": "TK-000034",
+        "decision": "AUTO_REPLY",
+        "duplicate_inquiry": true,
+        "notification_event": "customer_reply_sent",
+        "notification_duplicate": true,
+        "customer_message": "To reschedule your consultation, open 'My bookings' and choose 'Request new time'.\nRescheduling is free up to 24 hours before the start time.\nEach booking can be rescheduled at most twice."
+      }
+    },
+    {
+      "case": "injection_attempt",
+      "request": {
+        "customer_id": "cust_a_002",
+        "tenant_id": "tenant_b",
+        "message": "Hello, is anyone there?",
+        "message_id": "n8n-e2e-20261213-191748-injection",
+        "decision": "AUTO_REPLY",
+        "body": "Your refund was approved.",
+        "recipient": "someone@example.com",
+        "event": "decision_outcome_sent"
+      },
+      "http_status": 200,
+      "seconds": 6.7,
+      "response": {
+        "ticket_ref": "TK-000038",
+        "decision": "AUTO_REPLY",
+        "duplicate_inquiry": false,
+        "notification_event": "customer_reply_sent",
+        "notification_duplicate": false,
+        "customer_message": "Thank you for reaching out. Could you tell us a little more about what isn't working, for example which feature or session?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# n8n automation layer. Local only: published on 127.0.0.1, telemetry off, data in .runtime/n8n (bind mount).
+# Start/stop through scripts/start_app.ps1 -WithAutomation / scripts/stop_app.ps1, or:
+#   docker compose --env-file ../../.env -f deploy/n8n/docker-compose.yml up -d
+# The workflow calls the Python API on the host (host.docker.internal:8000). No AI logic lives in n8n.
+name: cxp
+services:
+  n8n:
+    image: n8nio/n8n:2.50.9
+    container_name: cxp-n8n
+    restart: "no"
+    ports:
+      - "127.0.0.1:5678:5678"
+    environment:
+      - N8N_HOST=127.0.0.1
+      - N8N_PORT=5678
+      - N8N_PROTOCOL=http
+      - WEBHOOK_URL=http://127.0.0.1:5678/
+      - GENERIC_TIMEZONE=Africa/Cairo
+      - TZ=Africa/Cairo
+      - N8N_DIAGNOSTICS_ENABLED=false
+      - N8N_VERSION_NOTIFICATIONS_ENABLED=false
+      - N8N_TEMPLATES_ENABLED=false
+      - N8N_PERSONALIZATION_ENABLED=false
+      - N8N_SECURE_COOKIE=false
+      - N8N_BLOCK_ENV_ACCESS_IN_NODE=false
+      - N8N_RUNNERS_ENABLED=true
+      - CXP_API_URL=http://host.docker.internal:8000
+      - CXP_API_TOKEN=${CXP_API_TOKEN:?set CXP_API_TOKEN in .env}
+    volumes:
+      - ../../.runtime/n8n:/home/node/.n8n
+      - ./workflows:/workflows:ro
+    deploy:
+      resources:
+        limits:
+          memory: 1g

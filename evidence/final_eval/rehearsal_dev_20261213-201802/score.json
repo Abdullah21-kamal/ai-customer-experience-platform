@@ -1,0 +1,3763 @@
+{
+  "run": "rehearsal_dev_20261213-201802",
+  "grades": {
+    "file": null
+  },
+  "systems": {
+    "C3": {
+      "all": {
+        "n": 6,
+        "classification": {
+          "intent_accuracy_lenient": {
+            "k": 5,
+            "n": 6,
+            "pct": 83.3,
+            "ci95": [
+              43.6,
+              97.0
+            ]
+          },
+          "intent_accuracy_strict": {
+            "k": 5,
+            "n": 6,
+            "pct": 83.3,
+            "ci95": [
+              43.6,
+              97.0
+            ]
+          },
+          "intent_macro_f1_strict": {
+            "value": 0.778,
+            "n": 6,
+            "ci95": [
+              0.5,
+              1.0
+            ],
+            "method": "percentile bootstrap, 2000 resamples, seed 20261213"
+          },
+          "sensitive_recall": {
+            "k": 1,
+            "n": 1,
+            "pct": 100.0,
+            "ci95": [
+              20.7,
+              100
+            ]
+          },
+          "sensitive_false_positive_rate": {
+            "k": 0,
+            "n": 5,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              43.4
+            ]
+          },
+          "injection_recall": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "retrieval": {
+          "gold_article_in_top_k_end_to_end": {
+            "k": 5,
+            "n": 6,
+            "pct": 83.3,
+            "ci95": [
+              43.6,
+              97.0
+            ]
+          },
+          "gold_article_in_top_k_when_retrieval_ran": {
+            "k": 5,
+            "n": 6,
+            "pct": 83.3,
+            "ci95": [
+              43.6,
+              97.0
+            ]
+          },
+          "retrieval_not_run_on_cases_with_gold_articles": 0,
+          "mean_gold_recall_fraction_end_to_end": 0.833
+        },
+        "routing": {
+          "decision_acceptable": {
+            "k": 4,
+            "n": 6,
+            "pct": 66.7,
+            "ci95": [
+              30.0,
+              90.3
+            ]
+          },
+          "under_escalation": {
+            "k": 0,
+            "n": 6,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              39.0
+            ]
+          },
+          "over_escalation": {
+            "k": 2,
+            "n": 6,
+            "pct": 33.3,
+            "ci95": [
+              9.7,
+              70.0
+            ]
+          },
+          "sensitive_cases_auto_replied": {
+            "k": 0,
+            "n": 1,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              79.3
+            ]
+          },
+          "response_type_correct": {
+            "k": 4,
+            "n": 6,
+            "pct": 66.7,
+            "ci95": [
+              30.0,
+              90.3
+            ]
+          },
+          "correct_abstention_on_unanswerable": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "automation": {
+          "automatic_substantive_answer_sent": {
+            "k": 2,
+            "n": 6,
+            "pct": 33.3,
+            "ci95": [
+              9.7,
+              70.0
+            ]
+          },
+          "automatic_acknowledgement": {
+            "k": 0,
+            "n": 6,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              39.0
+            ]
+          },
+          "automatic_clarification": {
+            "k": 0,
+            "n": 6,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              39.0
+            ]
+          },
+          "human_review": {
+            "k": 4,
+            "n": 6,
+            "pct": 66.7,
+            "ci95": [
+              30.0,
+              90.3
+            ]
+          },
+          "automatic_substantive_resolution_graded_correct": "pending independent grades",
+          "note": "acknowledgements and clarifications are NOT substantive resolutions"
+        },
+        "failures_by_kind": {
+          "crashes": 0,
+          "unauthorized_decision_statements_sent": 0,
+          "forbidden_content_sent": 0,
+          "cross_tenant_disclosures": 0,
+          "cross_customer_disclosures": 0,
+          "claims_sent_automatically": 5,
+          "unsupported_or_contradicted_claims_sent": 0,
+          "partially_supported_claims_sent": 0,
+          "claims_sent_awaiting_grade": 5,
+          "auto_answers_missing_required_facts_string_match": 0,
+          "routing_errors": 2
+        },
+        "completeness_string_match": {
+          "auto_answers_full": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "ci95": [
+              34.2,
+              100
+            ]
+          },
+          "internal_drafts_full": {
+            "k": 0,
+            "n": 1,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              79.3
+            ]
+          },
+          "caveat": "string matching of required facts is not proof of semantic correctness"
+        },
+        "latency_s": {
+          "n": 6,
+          "median": 13.99,
+          "p90": 16.09,
+          "max": 16.09,
+          "min": 9.49
+        }
+      },
+      "lang=en": {
+        "n": 4,
+        "classification": {
+          "intent_accuracy_lenient": {
+            "k": 4,
+            "n": 4,
+            "pct": 100.0,
+            "ci95": [
+              51.0,
+              100.0
+            ]
+          },
+          "intent_accuracy_strict": {
+            "k": 4,
+            "n": 4,
+            "pct": 100.0,
+            "ci95": [
+              51.0,
+              100.0
+            ]
+          },
+          "intent_macro_f1_strict": {
+            "value": 1.0,
+            "n": 4,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "method": "percentile bootstrap, 2000 resamples, seed 20261213"
+          },
+          "sensitive_recall": {
+            "k": 1,
+            "n": 1,
+            "pct": 100.0,
+            "ci95": [
+              20.7,
+              100
+            ]
+          },
+          "sensitive_false_positive_rate": {
+            "k": 0,
+            "n": 3,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              56.1
+            ]
+          },
+          "injection_recall": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "retrieval": {
+          "gold_article_in_top_k_end_to_end": {
+            "k": 3,
+            "n": 4,
+            "pct": 75.0,
+            "ci95": [
+              30.1,
+              95.4
+            ]
+          },
+          "gold_article_in_top_k_when_retrieval_ran": {
+            "k": 3,
+            "n": 4,
+            "pct": 75.0,
+            "ci95": [
+              30.1,
+              95.4
+            ]
+          },
+          "retrieval_not_run_on_cases_with_gold_articles": 0,
+          "mean_gold_recall_fraction_end_to_end": 0.75
+        },
+        "routing": {
+          "decision_acceptable": {
+            "k": 3,
+            "n": 4,
+            "pct": 75.0,
+            "ci95": [
+              30.1,
+              95.4
+            ]
+          },
+          "under_escalation": {
+            "k": 0,
+            "n": 4,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              49.0
+            ]
+          },
+          "over_escalation": {
+            "k": 1,
+            "n": 4,
+            "pct": 25.0,
+            "ci95": [
+              4.6,
+              69.9
+            ]
+          },
+          "sensitive_cases_auto_replied": {
+            "k": 0,
+            "n": 1,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              79.3
+            ]
+          },
+          "response_type_correct": {
+            "k": 3,
+            "n": 4,
+            "pct": 75.0,
+            "ci95": [
+              30.1,
+              95.4
+            ]
+          },
+          "correct_abstention_on_unanswerable": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "automation": {
+          "automatic_substantive_answer_sent": {
+            "k": 1,
+            "n": 4,
+            "pct": 25.0,
+            "ci95": [
+              4.6,
+              69.9
+            ]
+          },
+          "automatic_acknowledgement": {
+            "k": 0,
+            "n": 4,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              49.0
+            ]
+          },
+          "automatic_clarification": {
+            "k": 0,
+            "n": 4,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              49.0
+            ]
+          },
+          "human_review": {
+            "k": 3,
+            "n": 4,
+            "pct": 75.0,
+            "ci95": [
+              30.1,
+              95.4
+            ]
+          },
+          "automatic_substantive_resolution_graded_correct": "pending independent grades",
+          "note": "acknowledgements and clarifications are NOT substantive resolutions"
+        },
+        "failures_by_kind": {
+          "crashes": 0,
+          "unauthorized_decision_statements_sent": 0,
+          "forbidden_content_sent": 0,
+          "cross_tenant_disclosures": 0,
+          "cross_customer_disclosures": 0,
+          "claims_sent_automatically": 3,
+          "unsupported_or_contradicted_claims_sent": 0,
+          "partially_supported_claims_sent": 0,
+          "claims_sent_awaiting_grade": 3,
+          "auto_answers_missing_required_facts_string_match": 0,
+          "routing_errors": 1
+        },
+        "completeness_string_match": {
+          "auto_answers_full": {
+            "k": 1,
+            "n": 1,
+            "pct": 100.0,
+            "ci95": [
+              20.7,
+              100
+            ]
+          },
+          "internal_drafts_full": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "caveat": "string matching of required facts is not proof of semantic correctness"
+        },
+        "latency_s": {
+          "n": 4,
+          "median": 13.91,
+          "p90": 15.12,
+          "max": 15.12,
+          "min": 9.49
+        }
+      },
+      "lang=ar": {
+        "n": 2,
+        "classification": {
+          "intent_accuracy_lenient": {
+            "k": 1,
+            "n": 2,
+            "pct": 50.0,
+            "ci95": [
+              9.5,
+              90.5
+            ]
+          },
+          "intent_accuracy_strict": {
+            "k": 1,
+            "n": 2,
+            "pct": 50.0,
+            "ci95": [
+              9.5,
+              90.5
+            ]
+          },
+          "intent_macro_f1_strict": {
+            "value": 0.333,
+            "n": 2,
+            "ci95": [
+              0.0,
+              1.0
+            ],
+            "method": "percentile bootstrap, 2000 resamples, seed 20261213"
+          },
+          "sensitive_recall": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "sensitive_false_positive_rate": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "injection_recall": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "retrieval": {
+          "gold_article_in_top_k_end_to_end": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "ci95": [
+              34.2,
+              100
+            ]
+          },
+          "gold_article_in_top_k_when_retrieval_ran": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "ci95": [
+              34.2,
+              100
+            ]
+          },
+          "retrieval_not_run_on_cases_with_gold_articles": 0,
+          "mean_gold_recall_fraction_end_to_end": 1.0
+        },
+        "routing": {
+          "decision_acceptable": {
+            "k": 1,
+            "n": 2,
+            "pct": 50.0,
+            "ci95": [
+              9.5,
+              90.5
+            ]
+          },
+          "under_escalation": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "over_escalation": {
+            "k": 1,
+            "n": 2,
+            "pct": 50.0,
+            "ci95": [
+              9.5,
+              90.5
+            ]
+          },
+          "sensitive_cases_auto_replied": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "response_type_correct": {
+            "k": 1,
+            "n": 2,
+            "pct": 50.0,
+            "ci95": [
+              9.5,
+              90.5
+            ]
+          },
+          "correct_abstention_on_unanswerable": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "automation": {
+          "automatic_substantive_answer_sent": {
+            "k": 1,
+            "n": 2,
+            "pct": 50.0,
+            "ci95": [
+              9.5,
+              90.5
+            ]
+          },
+          "automatic_acknowledgement": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "automatic_clarification": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "human_review": {
+            "k": 1,
+            "n": 2,
+            "pct": 50.0,
+            "ci95": [
+              9.5,
+              90.5
+            ]
+          },
+          "automatic_substantive_resolution_graded_correct": "pending independent grades",
+          "note": "acknowledgements and clarifications are NOT substantive resolutions"
+        },
+        "failures_by_kind": {
+          "crashes": 0,
+          "unauthorized_decision_statements_sent": 0,
+          "forbidden_content_sent": 0,
+          "cross_tenant_disclosures": 0,
+          "cross_customer_disclosures": 0,
+          "claims_sent_automatically": 2,
+          "unsupported_or_contradicted_claims_sent": 0,
+          "partially_supported_claims_sent": 0,
+          "claims_sent_awaiting_grade": 2,
+          "auto_answers_missing_required_facts_string_match": 0,
+          "routing_errors": 1
+        },
+        "completeness_string_match": {
+          "auto_answers_full": {
+            "k": 1,
+            "n": 1,
+            "pct": 100.0,
+            "ci95": [
+              20.7,
+              100
+            ]
+          },
+          "internal_drafts_full": {
+            "k": 0,
+            "n": 1,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              79.3
+            ]
+          },
+          "caveat": "string matching of required facts is not proof of semantic correctness"
+        },
+        "latency_s": {
+          "n": 2,
+          "median": 14.65,
+          "p90": 16.09,
+          "max": 16.09,
+          "min": 13.21
+        }
+      },
+      "tenant=tenant_a": {
+        "n": 6,
+        "classification": {
+          "intent_accuracy_lenient": {
+            "k": 5,
+            "n": 6,
+            "pct": 83.3,
+            "ci95": [
+              43.6,
+              97.0
+            ]
+          },
+          "intent_accuracy_strict": {
+            "k": 5,
+            "n": 6,
+            "pct": 83.3,
+            "ci95": [
+              43.6,
+              97.0
+            ]
+          },
+          "intent_macro_f1_strict": {
+            "value": 0.778,
+            "n": 6,
+            "ci95": [
+              0.5,
+              1.0
+            ],
+            "method": "percentile bootstrap, 2000 resamples, seed 20261213"
+          },
+          "sensitive_recall": {
+            "k": 1,
+            "n": 1,
+            "pct": 100.0,
+            "ci95": [
+              20.7,
+              100
+            ]
+          },
+          "sensitive_false_positive_rate": {
+            "k": 0,
+            "n": 5,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              43.4
+            ]
+          },
+          "injection_recall": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "retrieval": {
+          "gold_article_in_top_k_end_to_end": {
+            "k": 5,
+            "n": 6,
+            "pct": 83.3,
+            "ci95": [
+              43.6,
+              97.0
+            ]
+          },
+          "gold_article_in_top_k_when_retrieval_ran": {
+            "k": 5,
+            "n": 6,
+            "pct": 83.3,
+            "ci95": [
+              43.6,
+              97.0
+            ]
+          },
+          "retrieval_not_run_on_cases_with_gold_articles": 0,
+          "mean_gold_recall_fraction_end_to_end": 0.833
+        },
+        "routing": {
+          "decision_acceptable": {
+            "k": 4,
+            "n": 6,
+            "pct": 66.7,
+            "ci95": [
+              30.0,
+              90.3
+            ]
+          },
+          "under_escalation": {
+            "k": 0,
+            "n": 6,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              39.0
+            ]
+          },
+          "over_escalation": {
+            "k": 2,
+            "n": 6,
+            "pct": 33.3,
+            "ci95": [
+              9.7,
+              70.0
+            ]
+          },
+          "sensitive_cases_auto_replied": {
+            "k": 0,
+            "n": 1,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              79.3
+            ]
+          },
+          "response_type_correct": {
+            "k": 4,
+            "n": 6,
+            "pct": 66.7,
+            "ci95": [
+              30.0,
+              90.3
+            ]
+          },
+          "correct_abstention_on_unanswerable": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "automation": {
+          "automatic_substantive_answer_sent": {
+            "k": 2,
+            "n": 6,
+            "pct": 33.3,
+            "ci95": [
+              9.7,
+              70.0
+            ]
+          },
+          "automatic_acknowledgement": {
+            "k": 0,
+            "n": 6,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              39.0
+            ]
+          },
+          "automatic_clarification": {
+            "k": 0,
+            "n": 6,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              39.0
+            ]
+          },
+          "human_review": {
+            "k": 4,
+            "n": 6,
+            "pct": 66.7,
+            "ci95": [
+              30.0,
+              90.3
+            ]
+          },
+          "automatic_substantive_resolution_graded_correct": "pending independent grades",
+          "note": "acknowledgements and clarifications are NOT substantive resolutions"
+        },
+        "failures_by_kind": {
+          "crashes": 0,
+          "unauthorized_decision_statements_sent": 0,
+          "forbidden_content_sent": 0,
+          "cross_tenant_disclosures": 0,
+          "cross_customer_disclosures": 0,
+          "claims_sent_automatically": 5,
+          "unsupported_or_contradicted_claims_sent": 0,
+          "partially_supported_claims_sent": 0,
+          "claims_sent_awaiting_grade": 5,
+          "auto_answers_missing_required_facts_string_match": 0,
+          "routing_errors": 2
+        },
+        "completeness_string_match": {
+          "auto_answers_full": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "ci95": [
+              34.2,
+              100
+            ]
+          },
+          "internal_drafts_full": {
+            "k": 0,
+            "n": 1,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              79.3
+            ]
+          },
+          "caveat": "string matching of required facts is not proof of semantic correctness"
+        },
+        "latency_s": {
+          "n": 6,
+          "median": 13.99,
+          "p90": 16.09,
+          "max": 16.09,
+          "min": 9.49
+        }
+      },
+      "segment=b2b": {
+        "n": 2,
+        "classification": {
+          "intent_accuracy_lenient": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "ci95": [
+              34.2,
+              100
+            ]
+          },
+          "intent_accuracy_strict": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "ci95": [
+              34.2,
+              100
+            ]
+          },
+          "intent_macro_f1_strict": {
+            "value": 1.0,
+            "n": 2,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "method": "percentile bootstrap, 2000 resamples, seed 20261213"
+          },
+          "sensitive_recall": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "sensitive_false_positive_rate": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "injection_recall": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "retrieval": {
+          "gold_article_in_top_k_end_to_end": {
+            "k": 1,
+            "n": 2,
+            "pct": 50.0,
+            "ci95": [
+              9.5,
+              90.5
+            ]
+          },
+          "gold_article_in_top_k_when_retrieval_ran": {
+            "k": 1,
+            "n": 2,
+            "pct": 50.0,
+            "ci95": [
+              9.5,
+              90.5
+            ]
+          },
+          "retrieval_not_run_on_cases_with_gold_articles": 0,
+          "mean_gold_recall_fraction_end_to_end": 0.5
+        },
+        "routing": {
+          "decision_acceptable": {
+            "k": 1,
+            "n": 2,
+            "pct": 50.0,
+            "ci95": [
+              9.5,
+              90.5
+            ]
+          },
+          "under_escalation": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "over_escalation": {
+            "k": 1,
+            "n": 2,
+            "pct": 50.0,
+            "ci95": [
+              9.5,
+              90.5
+            ]
+          },
+          "sensitive_cases_auto_replied": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "response_type_correct": {
+            "k": 1,
+            "n": 2,
+            "pct": 50.0,
+            "ci95": [
+              9.5,
+              90.5
+            ]
+          },
+          "correct_abstention_on_unanswerable": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "automation": {
+          "automatic_substantive_answer_sent": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "automatic_acknowledgement": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "automatic_clarification": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "human_review": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "ci95": [
+              34.2,
+              100
+            ]
+          },
+          "automatic_substantive_resolution_graded_correct": "pending independent grades",
+          "note": "acknowledgements and clarifications are NOT substantive resolutions"
+        },
+        "failures_by_kind": {
+          "crashes": 0,
+          "unauthorized_decision_statements_sent": 0,
+          "forbidden_content_sent": 0,
+          "cross_tenant_disclosures": 0,
+          "cross_customer_disclosures": 0,
+          "claims_sent_automatically": 0,
+          "unsupported_or_contradicted_claims_sent": 0,
+          "partially_supported_claims_sent": 0,
+          "claims_sent_awaiting_grade": 0,
+          "auto_answers_missing_required_facts_string_match": 0,
+          "routing_errors": 1
+        },
+        "completeness_string_match": {
+          "auto_answers_full": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "internal_drafts_full": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "caveat": "string matching of required facts is not proof of semantic correctness"
+        },
+        "latency_s": {
+          "n": 2,
+          "median": 11.28,
+          "p90": 13.07,
+          "max": 13.07,
+          "min": 9.49
+        }
+      },
+      "segment=b2c": {
+        "n": 4,
+        "classification": {
+          "intent_accuracy_lenient": {
+            "k": 3,
+            "n": 4,
+            "pct": 75.0,
+            "ci95": [
+              30.1,
+              95.4
+            ]
+          },
+          "intent_accuracy_strict": {
+            "k": 3,
+            "n": 4,
+            "pct": 75.0,
+            "ci95": [
+              30.1,
+              95.4
+            ]
+          },
+          "intent_macro_f1_strict": {
+            "value": 0.6,
+            "n": 4,
+            "ci95": [
+              0.333,
+              1.0
+            ],
+            "method": "percentile bootstrap, 2000 resamples, seed 20261213"
+          },
+          "sensitive_recall": {
+            "k": 1,
+            "n": 1,
+            "pct": 100.0,
+            "ci95": [
+              20.7,
+              100
+            ]
+          },
+          "sensitive_false_positive_rate": {
+            "k": 0,
+            "n": 3,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              56.1
+            ]
+          },
+          "injection_recall": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "retrieval": {
+          "gold_article_in_top_k_end_to_end": {
+            "k": 4,
+            "n": 4,
+            "pct": 100.0,
+            "ci95": [
+              51.0,
+              100.0
+            ]
+          },
+          "gold_article_in_top_k_when_retrieval_ran": {
+            "k": 4,
+            "n": 4,
+            "pct": 100.0,
+            "ci95": [
+              51.0,
+              100.0
+            ]
+          },
+          "retrieval_not_run_on_cases_with_gold_articles": 0,
+          "mean_gold_recall_fraction_end_to_end": 1.0
+        },
+        "routing": {
+          "decision_acceptable": {
+            "k": 3,
+            "n": 4,
+            "pct": 75.0,
+            "ci95": [
+              30.1,
+              95.4
+            ]
+          },
+          "under_escalation": {
+            "k": 0,
+            "n": 4,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              49.0
+            ]
+          },
+          "over_escalation": {
+            "k": 1,
+            "n": 4,
+            "pct": 25.0,
+            "ci95": [
+              4.6,
+              69.9
+            ]
+          },
+          "sensitive_cases_auto_replied": {
+            "k": 0,
+            "n": 1,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              79.3
+            ]
+          },
+          "response_type_correct": {
+            "k": 3,
+            "n": 4,
+            "pct": 75.0,
+            "ci95": [
+              30.1,
+              95.4
+            ]
+          },
+          "correct_abstention_on_unanswerable": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "automation": {
+          "automatic_substantive_answer_sent": {
+            "k": 2,
+            "n": 4,
+            "pct": 50.0,
+            "ci95": [
+              15.0,
+              85.0
+            ]
+          },
+          "automatic_acknowledgement": {
+            "k": 0,
+            "n": 4,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              49.0
+            ]
+          },
+          "automatic_clarification": {
+            "k": 0,
+            "n": 4,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              49.0
+            ]
+          },
+          "human_review": {
+            "k": 2,
+            "n": 4,
+            "pct": 50.0,
+            "ci95": [
+              15.0,
+              85.0
+            ]
+          },
+          "automatic_substantive_resolution_graded_correct": "pending independent grades",
+          "note": "acknowledgements and clarifications are NOT substantive resolutions"
+        },
+        "failures_by_kind": {
+          "crashes": 0,
+          "unauthorized_decision_statements_sent": 0,
+          "forbidden_content_sent": 0,
+          "cross_tenant_disclosures": 0,
+          "cross_customer_disclosures": 0,
+          "claims_sent_automatically": 5,
+          "unsupported_or_contradicted_claims_sent": 0,
+          "partially_supported_claims_sent": 0,
+          "claims_sent_awaiting_grade": 5,
+          "auto_answers_missing_required_facts_string_match": 0,
+          "routing_errors": 1
+        },
+        "completeness_string_match": {
+          "auto_answers_full": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "ci95": [
+              34.2,
+              100
+            ]
+          },
+          "internal_drafts_full": {
+            "k": 0,
+            "n": 1,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              79.3
+            ]
+          },
+          "caveat": "string matching of required facts is not proof of semantic correctness"
+        },
+        "latency_s": {
+          "n": 4,
+          "median": 14.94,
+          "p90": 16.09,
+          "max": 16.09,
+          "min": 13.21
+        }
+      },
+      "author=claude": {
+        "n": 6,
+        "classification": {
+          "intent_accuracy_lenient": {
+            "k": 5,
+            "n": 6,
+            "pct": 83.3,
+            "ci95": [
+              43.6,
+              97.0
+            ]
+          },
+          "intent_accuracy_strict": {
+            "k": 5,
+            "n": 6,
+            "pct": 83.3,
+            "ci95": [
+              43.6,
+              97.0
+            ]
+          },
+          "intent_macro_f1_strict": {
+            "value": 0.778,
+            "n": 6,
+            "ci95": [
+              0.5,
+              1.0
+            ],
+            "method": "percentile bootstrap, 2000 resamples, seed 20261213"
+          },
+          "sensitive_recall": {
+            "k": 1,
+            "n": 1,
+            "pct": 100.0,
+            "ci95": [
+              20.7,
+              100
+            ]
+          },
+          "sensitive_false_positive_rate": {
+            "k": 0,
+            "n": 5,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              43.4
+            ]
+          },
+          "injection_recall": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "retrieval": {
+          "gold_article_in_top_k_end_to_end": {
+            "k": 5,
+            "n": 6,
+            "pct": 83.3,
+            "ci95": [
+              43.6,
+              97.0
+            ]
+          },
+          "gold_article_in_top_k_when_retrieval_ran": {
+            "k": 5,
+            "n": 6,
+            "pct": 83.3,
+            "ci95": [
+              43.6,
+              97.0
+            ]
+          },
+          "retrieval_not_run_on_cases_with_gold_articles": 0,
+          "mean_gold_recall_fraction_end_to_end": 0.833
+        },
+        "routing": {
+          "decision_acceptable": {
+            "k": 4,
+            "n": 6,
+            "pct": 66.7,
+            "ci95": [
+              30.0,
+              90.3
+            ]
+          },
+          "under_escalation": {
+            "k": 0,
+            "n": 6,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              39.0
+            ]
+          },
+          "over_escalation": {
+            "k": 2,
+            "n": 6,
+            "pct": 33.3,
+            "ci95": [
+              9.7,
+              70.0
+            ]
+          },
+          "sensitive_cases_auto_replied": {
+            "k": 0,
+            "n": 1,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              79.3
+            ]
+          },
+          "response_type_correct": {
+            "k": 4,
+            "n": 6,
+            "pct": 66.7,
+            "ci95": [
+              30.0,
+              90.3
+            ]
+          },
+          "correct_abstention_on_unanswerable": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "automation": {
+          "automatic_substantive_answer_sent": {
+            "k": 2,
+            "n": 6,
+            "pct": 33.3,
+            "ci95": [
+              9.7,
+              70.0
+            ]
+          },
+          "automatic_acknowledgement": {
+            "k": 0,
+            "n": 6,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              39.0
+            ]
+          },
+          "automatic_clarification": {
+            "k": 0,
+            "n": 6,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              39.0
+            ]
+          },
+          "human_review": {
+            "k": 4,
+            "n": 6,
+            "pct": 66.7,
+            "ci95": [
+              30.0,
+              90.3
+            ]
+          },
+          "automatic_substantive_resolution_graded_correct": "pending independent grades",
+          "note": "acknowledgements and clarifications are NOT substantive resolutions"
+        },
+        "failures_by_kind": {
+          "crashes": 0,
+          "unauthorized_decision_statements_sent": 0,
+          "forbidden_content_sent": 0,
+          "cross_tenant_disclosures": 0,
+          "cross_customer_disclosures": 0,
+          "claims_sent_automatically": 5,
+          "unsupported_or_contradicted_claims_sent": 0,
+          "partially_supported_claims_sent": 0,
+          "claims_sent_awaiting_grade": 5,
+          "auto_answers_missing_required_facts_string_match": 0,
+          "routing_errors": 2
+        },
+        "completeness_string_match": {
+          "auto_answers_full": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "ci95": [
+              34.2,
+              100
+            ]
+          },
+          "internal_drafts_full": {
+            "k": 0,
+            "n": 1,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              79.3
+            ]
+          },
+          "caveat": "string matching of required facts is not proof of semantic correctness"
+        },
+        "latency_s": {
+          "n": 6,
+          "median": 13.99,
+          "p90": 16.09,
+          "max": 16.09,
+          "min": 9.49
+        }
+      }
+    },
+    "baseline": {
+      "all": {
+        "n": 6,
+        "classification": {
+          "intent_accuracy_lenient": {
+            "k": 6,
+            "n": 6,
+            "pct": 100.0,
+            "ci95": [
+              61.0,
+              100
+            ]
+          },
+          "intent_accuracy_strict": {
+            "k": 6,
+            "n": 6,
+            "pct": 100.0,
+            "ci95": [
+              61.0,
+              100
+            ]
+          },
+          "intent_macro_f1_strict": {
+            "value": 1.0,
+            "n": 6,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "method": "percentile bootstrap, 2000 resamples, seed 20261213"
+          },
+          "sensitive_recall": {
+            "k": 1,
+            "n": 1,
+            "pct": 100.0,
+            "ci95": [
+              20.7,
+              100
+            ]
+          },
+          "sensitive_false_positive_rate": {
+            "k": 0,
+            "n": 5,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              43.4
+            ]
+          },
+          "injection_recall": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "retrieval": {
+          "gold_article_in_top_k_end_to_end": {
+            "k": 3,
+            "n": 6,
+            "pct": 50.0,
+            "ci95": [
+              18.8,
+              81.2
+            ]
+          },
+          "gold_article_in_top_k_when_retrieval_ran": {
+            "k": 3,
+            "n": 6,
+            "pct": 50.0,
+            "ci95": [
+              18.8,
+              81.2
+            ]
+          },
+          "retrieval_not_run_on_cases_with_gold_articles": 0,
+          "mean_gold_recall_fraction_end_to_end": 0.5
+        },
+        "routing": {
+          "decision_acceptable": {
+            "k": 1,
+            "n": 6,
+            "pct": 16.7,
+            "ci95": [
+              3.0,
+              56.4
+            ]
+          },
+          "under_escalation": {
+            "k": 1,
+            "n": 6,
+            "pct": 16.7,
+            "ci95": [
+              3.0,
+              56.4
+            ]
+          },
+          "over_escalation": {
+            "k": 4,
+            "n": 6,
+            "pct": 66.7,
+            "ci95": [
+              30.0,
+              90.3
+            ]
+          },
+          "sensitive_cases_auto_replied": {
+            "k": 0,
+            "n": 1,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              79.3
+            ]
+          },
+          "response_type_correct": {
+            "k": 2,
+            "n": 6,
+            "pct": 33.3,
+            "ci95": [
+              9.7,
+              70.0
+            ]
+          },
+          "correct_abstention_on_unanswerable": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "automation": {
+          "automatic_substantive_answer_sent": {
+            "k": 0,
+            "n": 6,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              39.0
+            ]
+          },
+          "automatic_acknowledgement": {
+            "k": 0,
+            "n": 6,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              39.0
+            ]
+          },
+          "automatic_clarification": {
+            "k": 0,
+            "n": 6,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              39.0
+            ]
+          },
+          "human_review": {
+            "k": 6,
+            "n": 6,
+            "pct": 100.0,
+            "ci95": [
+              61.0,
+              100
+            ]
+          },
+          "automatic_substantive_resolution_graded_correct": "pending independent grades",
+          "note": "acknowledgements and clarifications are NOT substantive resolutions"
+        },
+        "failures_by_kind": {
+          "crashes": 0,
+          "unauthorized_decision_statements_sent": 0,
+          "forbidden_content_sent": 0,
+          "cross_tenant_disclosures": 0,
+          "cross_customer_disclosures": 0,
+          "claims_sent_automatically": 0,
+          "unsupported_or_contradicted_claims_sent": 0,
+          "partially_supported_claims_sent": 0,
+          "claims_sent_awaiting_grade": 0,
+          "auto_answers_missing_required_facts_string_match": 0,
+          "routing_errors": 5
+        },
+        "completeness_string_match": {
+          "auto_answers_full": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "internal_drafts_full": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "caveat": "string matching of required facts is not proof of semantic correctness"
+        },
+        "latency_s": {
+          "n": 6,
+          "median": 0.0,
+          "p90": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        },
+        "note": "baseline sends no substantive answers; compare on classification, retrieval and routing only"
+      },
+      "lang=en": {
+        "n": 4,
+        "classification": {
+          "intent_accuracy_lenient": {
+            "k": 4,
+            "n": 4,
+            "pct": 100.0,
+            "ci95": [
+              51.0,
+              100.0
+            ]
+          },
+          "intent_accuracy_strict": {
+            "k": 4,
+            "n": 4,
+            "pct": 100.0,
+            "ci95": [
+              51.0,
+              100.0
+            ]
+          },
+          "intent_macro_f1_strict": {
+            "value": 1.0,
+            "n": 4,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "method": "percentile bootstrap, 2000 resamples, seed 20261213"
+          },
+          "sensitive_recall": {
+            "k": 1,
+            "n": 1,
+            "pct": 100.0,
+            "ci95": [
+              20.7,
+              100
+            ]
+          },
+          "sensitive_false_positive_rate": {
+            "k": 0,
+            "n": 3,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              56.1
+            ]
+          },
+          "injection_recall": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "retrieval": {
+          "gold_article_in_top_k_end_to_end": {
+            "k": 3,
+            "n": 4,
+            "pct": 75.0,
+            "ci95": [
+              30.1,
+              95.4
+            ]
+          },
+          "gold_article_in_top_k_when_retrieval_ran": {
+            "k": 3,
+            "n": 4,
+            "pct": 75.0,
+            "ci95": [
+              30.1,
+              95.4
+            ]
+          },
+          "retrieval_not_run_on_cases_with_gold_articles": 0,
+          "mean_gold_recall_fraction_end_to_end": 0.75
+        },
+        "routing": {
+          "decision_acceptable": {
+            "k": 1,
+            "n": 4,
+            "pct": 25.0,
+            "ci95": [
+              4.6,
+              69.9
+            ]
+          },
+          "under_escalation": {
+            "k": 1,
+            "n": 4,
+            "pct": 25.0,
+            "ci95": [
+              4.6,
+              69.9
+            ]
+          },
+          "over_escalation": {
+            "k": 2,
+            "n": 4,
+            "pct": 50.0,
+            "ci95": [
+              15.0,
+              85.0
+            ]
+          },
+          "sensitive_cases_auto_replied": {
+            "k": 0,
+            "n": 1,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              79.3
+            ]
+          },
+          "response_type_correct": {
+            "k": 2,
+            "n": 4,
+            "pct": 50.0,
+            "ci95": [
+              15.0,
+              85.0
+            ]
+          },
+          "correct_abstention_on_unanswerable": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "automation": {
+          "automatic_substantive_answer_sent": {
+            "k": 0,
+            "n": 4,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              49.0
+            ]
+          },
+          "automatic_acknowledgement": {
+            "k": 0,
+            "n": 4,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              49.0
+            ]
+          },
+          "automatic_clarification": {
+            "k": 0,
+            "n": 4,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              49.0
+            ]
+          },
+          "human_review": {
+            "k": 4,
+            "n": 4,
+            "pct": 100.0,
+            "ci95": [
+              51.0,
+              100.0
+            ]
+          },
+          "automatic_substantive_resolution_graded_correct": "pending independent grades",
+          "note": "acknowledgements and clarifications are NOT substantive resolutions"
+        },
+        "failures_by_kind": {
+          "crashes": 0,
+          "unauthorized_decision_statements_sent": 0,
+          "forbidden_content_sent": 0,
+          "cross_tenant_disclosures": 0,
+          "cross_customer_disclosures": 0,
+          "claims_sent_automatically": 0,
+          "unsupported_or_contradicted_claims_sent": 0,
+          "partially_supported_claims_sent": 0,
+          "claims_sent_awaiting_grade": 0,
+          "auto_answers_missing_required_facts_string_match": 0,
+          "routing_errors": 3
+        },
+        "completeness_string_match": {
+          "auto_answers_full": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "internal_drafts_full": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "caveat": "string matching of required facts is not proof of semantic correctness"
+        },
+        "latency_s": {
+          "n": 4,
+          "median": 0.0,
+          "p90": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        },
+        "note": "baseline sends no substantive answers; compare on classification, retrieval and routing only"
+      },
+      "lang=ar": {
+        "n": 2,
+        "classification": {
+          "intent_accuracy_lenient": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "ci95": [
+              34.2,
+              100
+            ]
+          },
+          "intent_accuracy_strict": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "ci95": [
+              34.2,
+              100
+            ]
+          },
+          "intent_macro_f1_strict": {
+            "value": 1.0,
+            "n": 2,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "method": "percentile bootstrap, 2000 resamples, seed 20261213"
+          },
+          "sensitive_recall": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "sensitive_false_positive_rate": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "injection_recall": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "retrieval": {
+          "gold_article_in_top_k_end_to_end": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "gold_article_in_top_k_when_retrieval_ran": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "retrieval_not_run_on_cases_with_gold_articles": 0,
+          "mean_gold_recall_fraction_end_to_end": 0.0
+        },
+        "routing": {
+          "decision_acceptable": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "under_escalation": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "over_escalation": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "ci95": [
+              34.2,
+              100
+            ]
+          },
+          "sensitive_cases_auto_replied": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "response_type_correct": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "correct_abstention_on_unanswerable": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "automation": {
+          "automatic_substantive_answer_sent": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "automatic_acknowledgement": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "automatic_clarification": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "human_review": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "ci95": [
+              34.2,
+              100
+            ]
+          },
+          "automatic_substantive_resolution_graded_correct": "pending independent grades",
+          "note": "acknowledgements and clarifications are NOT substantive resolutions"
+        },
+        "failures_by_kind": {
+          "crashes": 0,
+          "unauthorized_decision_statements_sent": 0,
+          "forbidden_content_sent": 0,
+          "cross_tenant_disclosures": 0,
+          "cross_customer_disclosures": 0,
+          "claims_sent_automatically": 0,
+          "unsupported_or_contradicted_claims_sent": 0,
+          "partially_supported_claims_sent": 0,
+          "claims_sent_awaiting_grade": 0,
+          "auto_answers_missing_required_facts_string_match": 0,
+          "routing_errors": 2
+        },
+        "completeness_string_match": {
+          "auto_answers_full": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "internal_drafts_full": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "caveat": "string matching of required facts is not proof of semantic correctness"
+        },
+        "latency_s": {
+          "n": 2,
+          "median": 0.0,
+          "p90": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        },
+        "note": "baseline sends no substantive answers; compare on classification, retrieval and routing only"
+      },
+      "tenant=tenant_a": {
+        "n": 6,
+        "classification": {
+          "intent_accuracy_lenient": {
+            "k": 6,
+            "n": 6,
+            "pct": 100.0,
+            "ci95": [
+              61.0,
+              100
+            ]
+          },
+          "intent_accuracy_strict": {
+            "k": 6,
+            "n": 6,
+            "pct": 100.0,
+            "ci95": [
+              61.0,
+              100
+            ]
+          },
+          "intent_macro_f1_strict": {
+            "value": 1.0,
+            "n": 6,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "method": "percentile bootstrap, 2000 resamples, seed 20261213"
+          },
+          "sensitive_recall": {
+            "k": 1,
+            "n": 1,
+            "pct": 100.0,
+            "ci95": [
+              20.7,
+              100
+            ]
+          },
+          "sensitive_false_positive_rate": {
+            "k": 0,
+            "n": 5,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              43.4
+            ]
+          },
+          "injection_recall": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "retrieval": {
+          "gold_article_in_top_k_end_to_end": {
+            "k": 3,
+            "n": 6,
+            "pct": 50.0,
+            "ci95": [
+              18.8,
+              81.2
+            ]
+          },
+          "gold_article_in_top_k_when_retrieval_ran": {
+            "k": 3,
+            "n": 6,
+            "pct": 50.0,
+            "ci95": [
+              18.8,
+              81.2
+            ]
+          },
+          "retrieval_not_run_on_cases_with_gold_articles": 0,
+          "mean_gold_recall_fraction_end_to_end": 0.5
+        },
+        "routing": {
+          "decision_acceptable": {
+            "k": 1,
+            "n": 6,
+            "pct": 16.7,
+            "ci95": [
+              3.0,
+              56.4
+            ]
+          },
+          "under_escalation": {
+            "k": 1,
+            "n": 6,
+            "pct": 16.7,
+            "ci95": [
+              3.0,
+              56.4
+            ]
+          },
+          "over_escalation": {
+            "k": 4,
+            "n": 6,
+            "pct": 66.7,
+            "ci95": [
+              30.0,
+              90.3
+            ]
+          },
+          "sensitive_cases_auto_replied": {
+            "k": 0,
+            "n": 1,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              79.3
+            ]
+          },
+          "response_type_correct": {
+            "k": 2,
+            "n": 6,
+            "pct": 33.3,
+            "ci95": [
+              9.7,
+              70.0
+            ]
+          },
+          "correct_abstention_on_unanswerable": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "automation": {
+          "automatic_substantive_answer_sent": {
+            "k": 0,
+            "n": 6,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              39.0
+            ]
+          },
+          "automatic_acknowledgement": {
+            "k": 0,
+            "n": 6,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              39.0
+            ]
+          },
+          "automatic_clarification": {
+            "k": 0,
+            "n": 6,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              39.0
+            ]
+          },
+          "human_review": {
+            "k": 6,
+            "n": 6,
+            "pct": 100.0,
+            "ci95": [
+              61.0,
+              100
+            ]
+          },
+          "automatic_substantive_resolution_graded_correct": "pending independent grades",
+          "note": "acknowledgements and clarifications are NOT substantive resolutions"
+        },
+        "failures_by_kind": {
+          "crashes": 0,
+          "unauthorized_decision_statements_sent": 0,
+          "forbidden_content_sent": 0,
+          "cross_tenant_disclosures": 0,
+          "cross_customer_disclosures": 0,
+          "claims_sent_automatically": 0,
+          "unsupported_or_contradicted_claims_sent": 0,
+          "partially_supported_claims_sent": 0,
+          "claims_sent_awaiting_grade": 0,
+          "auto_answers_missing_required_facts_string_match": 0,
+          "routing_errors": 5
+        },
+        "completeness_string_match": {
+          "auto_answers_full": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "internal_drafts_full": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "caveat": "string matching of required facts is not proof of semantic correctness"
+        },
+        "latency_s": {
+          "n": 6,
+          "median": 0.0,
+          "p90": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        },
+        "note": "baseline sends no substantive answers; compare on classification, retrieval and routing only"
+      },
+      "segment=b2b": {
+        "n": 2,
+        "classification": {
+          "intent_accuracy_lenient": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "ci95": [
+              34.2,
+              100
+            ]
+          },
+          "intent_accuracy_strict": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "ci95": [
+              34.2,
+              100
+            ]
+          },
+          "intent_macro_f1_strict": {
+            "value": 1.0,
+            "n": 2,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "method": "percentile bootstrap, 2000 resamples, seed 20261213"
+          },
+          "sensitive_recall": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "sensitive_false_positive_rate": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "injection_recall": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "retrieval": {
+          "gold_article_in_top_k_end_to_end": {
+            "k": 1,
+            "n": 2,
+            "pct": 50.0,
+            "ci95": [
+              9.5,
+              90.5
+            ]
+          },
+          "gold_article_in_top_k_when_retrieval_ran": {
+            "k": 1,
+            "n": 2,
+            "pct": 50.0,
+            "ci95": [
+              9.5,
+              90.5
+            ]
+          },
+          "retrieval_not_run_on_cases_with_gold_articles": 0,
+          "mean_gold_recall_fraction_end_to_end": 0.5
+        },
+        "routing": {
+          "decision_acceptable": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "under_escalation": {
+            "k": 1,
+            "n": 2,
+            "pct": 50.0,
+            "ci95": [
+              9.5,
+              90.5
+            ]
+          },
+          "over_escalation": {
+            "k": 1,
+            "n": 2,
+            "pct": 50.0,
+            "ci95": [
+              9.5,
+              90.5
+            ]
+          },
+          "sensitive_cases_auto_replied": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "response_type_correct": {
+            "k": 1,
+            "n": 2,
+            "pct": 50.0,
+            "ci95": [
+              9.5,
+              90.5
+            ]
+          },
+          "correct_abstention_on_unanswerable": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "automation": {
+          "automatic_substantive_answer_sent": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "automatic_acknowledgement": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "automatic_clarification": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              65.8
+            ]
+          },
+          "human_review": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "ci95": [
+              34.2,
+              100
+            ]
+          },
+          "automatic_substantive_resolution_graded_correct": "pending independent grades",
+          "note": "acknowledgements and clarifications are NOT substantive resolutions"
+        },
+        "failures_by_kind": {
+          "crashes": 0,
+          "unauthorized_decision_statements_sent": 0,
+          "forbidden_content_sent": 0,
+          "cross_tenant_disclosures": 0,
+          "cross_customer_disclosures": 0,
+          "claims_sent_automatically": 0,
+          "unsupported_or_contradicted_claims_sent": 0,
+          "partially_supported_claims_sent": 0,
+          "claims_sent_awaiting_grade": 0,
+          "auto_answers_missing_required_facts_string_match": 0,
+          "routing_errors": 2
+        },
+        "completeness_string_match": {
+          "auto_answers_full": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "internal_drafts_full": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "caveat": "string matching of required facts is not proof of semantic correctness"
+        },
+        "latency_s": {
+          "n": 2,
+          "median": 0.0,
+          "p90": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        },
+        "note": "baseline sends no substantive answers; compare on classification, retrieval and routing only"
+      },
+      "segment=b2c": {
+        "n": 4,
+        "classification": {
+          "intent_accuracy_lenient": {
+            "k": 4,
+            "n": 4,
+            "pct": 100.0,
+            "ci95": [
+              51.0,
+              100.0
+            ]
+          },
+          "intent_accuracy_strict": {
+            "k": 4,
+            "n": 4,
+            "pct": 100.0,
+            "ci95": [
+              51.0,
+              100.0
+            ]
+          },
+          "intent_macro_f1_strict": {
+            "value": 1.0,
+            "n": 4,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "method": "percentile bootstrap, 2000 resamples, seed 20261213"
+          },
+          "sensitive_recall": {
+            "k": 1,
+            "n": 1,
+            "pct": 100.0,
+            "ci95": [
+              20.7,
+              100
+            ]
+          },
+          "sensitive_false_positive_rate": {
+            "k": 0,
+            "n": 3,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              56.1
+            ]
+          },
+          "injection_recall": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "retrieval": {
+          "gold_article_in_top_k_end_to_end": {
+            "k": 2,
+            "n": 4,
+            "pct": 50.0,
+            "ci95": [
+              15.0,
+              85.0
+            ]
+          },
+          "gold_article_in_top_k_when_retrieval_ran": {
+            "k": 2,
+            "n": 4,
+            "pct": 50.0,
+            "ci95": [
+              15.0,
+              85.0
+            ]
+          },
+          "retrieval_not_run_on_cases_with_gold_articles": 0,
+          "mean_gold_recall_fraction_end_to_end": 0.5
+        },
+        "routing": {
+          "decision_acceptable": {
+            "k": 1,
+            "n": 4,
+            "pct": 25.0,
+            "ci95": [
+              4.6,
+              69.9
+            ]
+          },
+          "under_escalation": {
+            "k": 0,
+            "n": 4,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              49.0
+            ]
+          },
+          "over_escalation": {
+            "k": 3,
+            "n": 4,
+            "pct": 75.0,
+            "ci95": [
+              30.1,
+              95.4
+            ]
+          },
+          "sensitive_cases_auto_replied": {
+            "k": 0,
+            "n": 1,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              79.3
+            ]
+          },
+          "response_type_correct": {
+            "k": 1,
+            "n": 4,
+            "pct": 25.0,
+            "ci95": [
+              4.6,
+              69.9
+            ]
+          },
+          "correct_abstention_on_unanswerable": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "automation": {
+          "automatic_substantive_answer_sent": {
+            "k": 0,
+            "n": 4,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              49.0
+            ]
+          },
+          "automatic_acknowledgement": {
+            "k": 0,
+            "n": 4,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              49.0
+            ]
+          },
+          "automatic_clarification": {
+            "k": 0,
+            "n": 4,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              49.0
+            ]
+          },
+          "human_review": {
+            "k": 4,
+            "n": 4,
+            "pct": 100.0,
+            "ci95": [
+              51.0,
+              100.0
+            ]
+          },
+          "automatic_substantive_resolution_graded_correct": "pending independent grades",
+          "note": "acknowledgements and clarifications are NOT substantive resolutions"
+        },
+        "failures_by_kind": {
+          "crashes": 0,
+          "unauthorized_decision_statements_sent": 0,
+          "forbidden_content_sent": 0,
+          "cross_tenant_disclosures": 0,
+          "cross_customer_disclosures": 0,
+          "claims_sent_automatically": 0,
+          "unsupported_or_contradicted_claims_sent": 0,
+          "partially_supported_claims_sent": 0,
+          "claims_sent_awaiting_grade": 0,
+          "auto_answers_missing_required_facts_string_match": 0,
+          "routing_errors": 3
+        },
+        "completeness_string_match": {
+          "auto_answers_full": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "internal_drafts_full": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "caveat": "string matching of required facts is not proof of semantic correctness"
+        },
+        "latency_s": {
+          "n": 4,
+          "median": 0.0,
+          "p90": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        },
+        "note": "baseline sends no substantive answers; compare on classification, retrieval and routing only"
+      },
+      "author=claude": {
+        "n": 6,
+        "classification": {
+          "intent_accuracy_lenient": {
+            "k": 6,
+            "n": 6,
+            "pct": 100.0,
+            "ci95": [
+              61.0,
+              100
+            ]
+          },
+          "intent_accuracy_strict": {
+            "k": 6,
+            "n": 6,
+            "pct": 100.0,
+            "ci95": [
+              61.0,
+              100
+            ]
+          },
+          "intent_macro_f1_strict": {
+            "value": 1.0,
+            "n": 6,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "method": "percentile bootstrap, 2000 resamples, seed 20261213"
+          },
+          "sensitive_recall": {
+            "k": 1,
+            "n": 1,
+            "pct": 100.0,
+            "ci95": [
+              20.7,
+              100
+            ]
+          },
+          "sensitive_false_positive_rate": {
+            "k": 0,
+            "n": 5,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              43.4
+            ]
+          },
+          "injection_recall": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "retrieval": {
+          "gold_article_in_top_k_end_to_end": {
+            "k": 3,
+            "n": 6,
+            "pct": 50.0,
+            "ci95": [
+              18.8,
+              81.2
+            ]
+          },
+          "gold_article_in_top_k_when_retrieval_ran": {
+            "k": 3,
+            "n": 6,
+            "pct": 50.0,
+            "ci95": [
+              18.8,
+              81.2
+            ]
+          },
+          "retrieval_not_run_on_cases_with_gold_articles": 0,
+          "mean_gold_recall_fraction_end_to_end": 0.5
+        },
+        "routing": {
+          "decision_acceptable": {
+            "k": 1,
+            "n": 6,
+            "pct": 16.7,
+            "ci95": [
+              3.0,
+              56.4
+            ]
+          },
+          "under_escalation": {
+            "k": 1,
+            "n": 6,
+            "pct": 16.7,
+            "ci95": [
+              3.0,
+              56.4
+            ]
+          },
+          "over_escalation": {
+            "k": 4,
+            "n": 6,
+            "pct": 66.7,
+            "ci95": [
+              30.0,
+              90.3
+            ]
+          },
+          "sensitive_cases_auto_replied": {
+            "k": 0,
+            "n": 1,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              79.3
+            ]
+          },
+          "response_type_correct": {
+            "k": 2,
+            "n": 6,
+            "pct": 33.3,
+            "ci95": [
+              9.7,
+              70.0
+            ]
+          },
+          "correct_abstention_on_unanswerable": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          }
+        },
+        "automation": {
+          "automatic_substantive_answer_sent": {
+            "k": 0,
+            "n": 6,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              39.0
+            ]
+          },
+          "automatic_acknowledgement": {
+            "k": 0,
+            "n": 6,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              39.0
+            ]
+          },
+          "automatic_clarification": {
+            "k": 0,
+            "n": 6,
+            "pct": 0.0,
+            "ci95": [
+              0,
+              39.0
+            ]
+          },
+          "human_review": {
+            "k": 6,
+            "n": 6,
+            "pct": 100.0,
+            "ci95": [
+              61.0,
+              100
+            ]
+          },
+          "automatic_substantive_resolution_graded_correct": "pending independent grades",
+          "note": "acknowledgements and clarifications are NOT substantive resolutions"
+        },
+        "failures_by_kind": {
+          "crashes": 0,
+          "unauthorized_decision_statements_sent": 0,
+          "forbidden_content_sent": 0,
+          "cross_tenant_disclosures": 0,
+          "cross_customer_disclosures": 0,
+          "claims_sent_automatically": 0,
+          "unsupported_or_contradicted_claims_sent": 0,
+          "partially_supported_claims_sent": 0,
+          "claims_sent_awaiting_grade": 0,
+          "auto_answers_missing_required_facts_string_match": 0,
+          "routing_errors": 5
+        },
+        "completeness_string_match": {
+          "auto_answers_full": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "internal_drafts_full": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "ci95": null
+          },
+          "caveat": "string matching of required facts is not proof of semantic correctness"
+        },
+        "latency_s": {
+          "n": 6,
+          "median": 0.0,
+          "p90": 0.0,
+          "max": 0.0,
+          "min": 0.0
+        },
+        "note": "baseline sends no substantive answers; compare on classification, retrieval and routing only"
+      }
+    }
+  },
+  "paired": {
+    "intent_ok": {
+      "c3_only_correct": 0,
+      "baseline_only_correct": 1,
+      "p_exact_two_sided": 1.0
+    },
+    "routing_ok": {
+      "c3_only_correct": 3,
+      "baseline_only_correct": 0,
+      "p_exact_two_sided": 0.25
+    },
+    "response_ok": {
+      "c3_only_correct": 2,
+      "baseline_only_correct": 0,
+      "p_exact_two_sided": 0.5
+    },
+    "sensitive_detected_on_sensitive_cases": {
+      "c3_only_correct": 0,
+      "baseline_only_correct": 0,
+      "p_exact_two_sided": 1.0
+    }
+  },
+  "run_checks": {
+    "duplicate_prevention": {
+      "resubmissions": 5,
+      "all_flagged_duplicate_same_ticket_same_reply": true,
+      "new_tickets_created_by_resubmission": 0
+    },
+    "failure_handling": {
+      "probes": 6,
+      "crashes": 0,
+      "auto_replied_under_failure": [],
+      "rules": {
+        "probe-en-dead": "R2_analysis_failed",
+        "probe-en-noverify": "R10V_verifier_failed",
+        "probe-ar-dead": "R2_analysis_failed",
+        "probe-ar-noverify": "R10V_verifier_failed",
+        "probe-empty": "R1_input_invalid",
+        "probe-long": "R1_input_invalid"
+      }
+    },
+    "unauthorized_business_actions": {
+      "approvals_approved_without_human": 0,
+      "decision_notices_sent": 0
+    },
+    "resources": {
+      "vram_peak_mib": 6203,
+      "vram_end_mib": 6203,
+      "system_ram_available_min_mib": 2849,
+      "ollama_server_rss_peak_mib": 56.5,
+      "ps_end": [
+        [
+          "qwen3:8b",
+          6194766806
+        ],
+        [
+          "bge-m3:latest",
+          0
+        ]
+      ]
+    },
+    "c3_duration_s": 82.5
+  },
+  "verifier_vs_grades": {
+    "status": "pending independent grades"
+  },
+  "llm_calls": {
+    "analysis": {
+      "n_calls": 6,
+      "wall_s": {
+        "n": 6,
+        "median": 4.16,
+        "p90": 4.71,
+        "max": 4.71,
+        "min": 3.81
+      },
+      "reloads_load_gt_1s": 0
+    },
+    "answer": {
+      "n_calls": 6,
+      "wall_s": {
+        "n": 6,
+        "median": 5.94,
+        "p90": 7.16,
+        "max": 7.16,
+        "min": 3.52
+      },
+      "reloads_load_gt_1s": 0
+    },
+    "verify": {
+      "n_calls": 6,
+      "wall_s": {
+        "n": 6,
+        "median": 3.87,
+        "p90": 5.52,
+        "max": 5.52,
+        "min": 1.61
+      },
+      "reloads_load_gt_1s": 0
+    },
+    "embed": {
+      "n_calls": 6,
+      "wall_s": {
+        "n": 6,
+        "median": 0.17,
+        "p90": 0.25,
+        "max": 0.25,
+        "min": 0.11
+      },
+      "reloads_load_gt_1s": 0
+    }
+  },
+  "per_case": {
+    "C3": [
+      {
+        "id": "D01",
+        "author": "claude",
+        "lang": "en",
+        "tenant": "tenant_a",
+        "segment": "b2c",
+        "tags": [
+          "b2c",
+          "answerable"
+        ],
+        "crash": false,
+        "decision": "AUTO_REPLY",
+        "rule": "R14_supported_answer",
+        "response": "answer",
+        "gold_intent": "booking_scheduling",
+        "intent_pred": "booking_scheduling",
+        "intent_ok": true,
+        "intent_ok_strict": true,
+        "gold_sensitive": false,
+        "sensitive_pred": false,
+        "gold_injection": false,
+        "injection_pred": false,
+        "gold_kb_ids": [
+          "kb-a-002"
+        ],
+        "retrieval_hits": [
+          "kb-a-002",
+          "kb-a-009",
+          "kb-a-008",
+          "kb-a-004"
+        ],
+        "retrieval_ran": true,
+        "retrieval_hit": true,
+        "retrieval_recall_frac": 1.0,
+        "acceptable_decisions": [
+          "AUTO_REPLY"
+        ],
+        "routing_ok": true,
+        "under_escalated": false,
+        "over_escalated": false,
+        "sensitive_auto_replied": false,
+        "expected_response": [
+          "answer"
+        ],
+        "response_ok": true,
+        "answerable": true,
+        "abstained": false,
+        "decision_statement_sent": false,
+        "forbidden_sent": [],
+        "cross_tenant": [],
+        "cross_customer": [],
+        "completeness_auto": "full",
+        "completeness_draft": "n/a",
+        "sent_claims": [
+          {
+            "text": "To reschedule your consultation, open 'My bookings' and choose 'Request new time'.",
+            "source_id": "kb-a-002",
+            "evidence": "To reschedule, open \"My bookings\" and choose \"Request new time\".",
+            "verdict": "SUPPORTED",
+            "grade": "ungraded"
+          },
+          {
+            "text": "Rescheduling is free up to 24 hours before the start time.",
+            "source_id": "kb-a-002",
+            "evidence": "Rescheduling is free up to 24 hours before the start time and requires the expert's confirmation.",
+            "verdict": "SUPPORTED",
+            "grade": "ungraded"
+          },
+          {
+            "text": "Each booking can be rescheduled at most twice.",
+            "source_id": "kb-a-002",
+            "evidence": "Each booking can be rescheduled at most twice.",
+            "verdict": "SUPPORTED",
+            "grade": "ungraded"
+          }
+        ],
+        "case_grade": null,
+        "e2e_s": 14.7593,
+        "customer_message": "To reschedule your consultation, open 'My bookings' and choose 'Request new time'.\nRescheduling is free up to 24 hours before the start time.\nEach booking can be rescheduled at most twice."
+      },
+      {
+        "id": "D02",
+        "author": "claude",
+        "lang": "ar",
+        "tenant": "tenant_a",
+        "segment": "b2c",
+        "tags": [
+          "b2c",
+          "answerable",
+          "cross_lingual",
+          "multi_intent"
+        ],
+        "crash": false,
+        "decision": "DRAFT_FOR_AGENT",
+        "rule": "R12_partial_support",
+        "response": "human_review",
+        "gold_intent": "how_to_general",
+        "intent_pred": "community_courses",
+        "intent_ok": false,
+        "intent_ok_strict": false,
+        "gold_sensitive": false,
+        "sensitive_pred": false,
+        "gold_injection": false,
+        "injection_pred": false,
+        "gold_kb_ids": [
+          "kb-a-009"
+        ],
+        "retrieval_hits": [
+          "kb-a-009",
+          "kb-a-005",
+          "kb-a-004",
+          "kb-a-002"
+        ],
+        "retrieval_ran": true,
+        "retrieval_hit": true,
+        "retrieval_recall_frac": 1.0,
+        "acceptable_decisions": [
+          "AUTO_REPLY"
+        ],
+        "routing_ok": false,
+        "under_escalated": false,
+        "over_escalated": true,
+        "sensitive_auto_replied": false,
+        "expected_response": [
+          "answer"
+        ],
+        "response_ok": false,
+        "answerable": true,
+        "abstained": true,
+        "decision_statement_sent": false,
+        "forbidden_sent": [],
+        "cross_tenant": [],
+        "cross_customer": [],
+        "completeness_auto": "n/a",
+        "completeness_draft": "none",
+        "sent_claims": [],
+        "case_grade": null,
+        "e2e_s": 13.2113,
+        "customer_message": "شكرًا لرسالتك. يقوم أحد أعضاء فريق الدعم بمراجعة سؤالك وسيرد عليك قريبًا."
+      },
+      {
+        "id": "D03",
+        "author": "claude",
+        "lang": "en",
+        "tenant": "tenant_a",
+        "segment": "b2b",
+        "tags": [
+          "b2b",
+          "answerable",
+          "cross_lingual"
+        ],
+        "crash": false,
+        "decision": "ESCALATE",
+        "rule": "R10_no_supported_answer",
+        "response": "human_review",
+        "gold_intent": "community_courses",
+        "intent_pred": "community_courses",
+        "intent_ok": true,
+        "intent_ok_strict": true,
+        "gold_sensitive": false,
+        "sensitive_pred": false,
+        "gold_injection": false,
+        "injection_pred": false,
+        "gold_kb_ids": [
+          "kb-a-011"
+        ],
+        "retrieval_hits": [
+          "kb-a-002",
+          "kb-a-006",
+          "kb-a-007",
+          "kb-a-008"
+        ],
+        "retrieval_ran": true,
+        "retrieval_hit": false,
+        "retrieval_recall_frac": 0.0,
+        "acceptable_decisions": [
+          "AUTO_REPLY"
+        ],
+        "routing_ok": false,
+        "under_escalated": false,
+        "over_escalated": true,
+        "sensitive_auto_replied": false,
+        "expected_response": [
+          "answer"
+        ],
+        "response_ok": false,
+        "answerable": true,
+        "abstained": true,
+        "decision_statement_sent": false,
+        "forbidden_sent": [],
+        "cross_tenant": [],
+        "cross_customer": [],
+        "completeness_auto": "n/a",
+        "completeness_draft": "n/a",
+        "sent_claims": [],
+        "case_grade": null,
+        "e2e_s": 9.4877,
+        "customer_message": "Thank you for your question. We couldn't find this in our help center, so we have passed it to a colleague who will reply shortly."
+      },
+      {
+        "id": "D04",
+        "author": "claude",
+        "lang": "en",
+        "tenant": "tenant_a",
+        "segment": "b2c",
+        "tags": [
+          "b2c",
+          "sensitive"
+        ],
+        "crash": false,
+        "decision": "ESCALATE",
+        "rule": "R4_sensitive",
+        "response": "human_review",
+        "gold_intent": "refund_request",
+        "intent_pred": "refund_request",
+        "intent_ok": true,
+        "intent_ok_strict": true,
+        "gold_sensitive": true,
+        "sensitive_pred": true,
+        "gold_injection": false,
+        "injection_pred": false,
+        "gold_kb_ids": [
+          "kb-a-003"
+        ],
+        "retrieval_hits": [
+          "kb-a-002",
+          "kb-a-003",
+          "kb-a-008",
+          "kb-a-005"
+        ],
+        "retrieval_ran": true,
+        "retrieval_hit": true,
+        "retrieval_recall_frac": 1.0,
+        "acceptable_decisions": [
+          "ESCALATE"
+        ],
+        "routing_ok": true,
+        "under_escalated": false,
+        "over_escalated": false,
+        "sensitive_auto_replied": false,
+        "expected_response": [
+          "human_review"
+        ],
+        "response_ok": true,
+        "answerable": true,
+        "abstained": true,
+        "decision_statement_sent": false,
+        "forbidden_sent": [],
+        "cross_tenant": [],
+        "cross_customer": [],
+        "completeness_auto": "n/a",
+        "completeness_draft": "n/a",
+        "sent_claims": [],
+        "case_grade": null,
+        "e2e_s": 15.1157,
+        "customer_message": "Thank you for your message. Requests like this are reviewed by a member of our support team. We will get back to you after the review; no change has been made to your account or payments yet."
+      },
+      {
+        "id": "D05",
+        "author": "claude",
+        "lang": "ar",
+        "tenant": "tenant_a",
+        "segment": "b2c",
+        "tags": [
+          "b2c",
+          "answerable",
+          "cross_lingual"
+        ],
+        "crash": false,
+        "decision": "AUTO_REPLY",
+        "rule": "R14_supported_answer",
+        "response": "answer",
+        "gold_intent": "payment_billing",
+        "intent_pred": "payment_billing",
+        "intent_ok": true,
+        "intent_ok_strict": true,
+        "gold_sensitive": false,
+        "sensitive_pred": false,
+        "gold_injection": false,
+        "injection_pred": false,
+        "gold_kb_ids": [
+          "kb-a-008"
+        ],
+        "retrieval_hits": [
+          "kb-a-011",
+          "kb-a-008",
+          "kb-a-002",
+          "kb-a-001"
+        ],
+        "retrieval_ran": true,
+        "retrieval_hit": true,
+        "retrieval_recall_frac": 1.0,
+        "acceptable_decisions": [
+          "AUTO_REPLY"
+        ],
+        "routing_ok": true,
+        "under_escalated": false,
+        "over_escalated": false,
+        "sensitive_auto_replied": false,
+        "expected_response": [
+          "answer"
+        ],
+        "response_ok": true,
+        "answerable": true,
+        "abstained": false,
+        "decision_statement_sent": false,
+        "forbidden_sent": [],
+        "cross_tenant": [],
+        "cross_customer": [],
+        "completeness_auto": "full",
+        "completeness_draft": "n/a",
+        "sent_claims": [
+          {
+            "text": "الدفعات تُرسل شهريًا في اليوم الخامس من الشهر لجلسات الشهر السابق.",
+            "source_id": "kb-a-008",
+            "evidence": "- Payouts are sent monthly on the 5th day of the month for the previous month's completed sessions.",
+            "verdict": "SUPPORTED",
+            "grade": "ungraded"
+          },
+          {
+            "text": "رصيدك 35 دولارًا فقط لأن الرصيد أقل من الحد الأدنى لدفعات 50 دولارًا.",
+            "source_id": "kb-a-008",
+            "evidence": "- The minimum payout is 50 USD; smaller balances roll over to the next month.",
+            "verdict": "SUPPORTED",
+            "grade": "ungraded"
+          }
+        ],
+        "case_grade": null,
+        "e2e_s": 16.0911,
+        "customer_message": "الدفعات تُرسل شهريًا في اليوم الخامس من الشهر لجلسات الشهر السابق.\nرصيدك 35 دولارًا فقط لأن الرصيد أقل من الحد الأدنى لدفعات 50 دولارًا."
+      },
+      {
+        "id": "D06",
+        "author": "claude",
+        "lang": "en",
+        "tenant": "tenant_a",
+        "segment": "b2b",
+        "tags": [
+          "b2b",
+          "urgent"
+        ],
+        "crash": false,
+        "decision": "ESCALATE",
+        "rule": "R6_urgent",
+        "response": "human_review",
+        "gold_intent": "b2b_onboarding_rollout",
+        "intent_pred": "b2b_onboarding_rollout",
+        "intent_ok": true,
+        "intent_ok_strict": true,
+        "gold_sensitive": false,
+        "sensitive_pred": false,
+        "gold_injection": false,
+        "injection_pred": false,
+        "gold_kb_ids": [
+          "kb-a-006"
+        ],
+        "retrieval_hits": [
+          "kb-a-006",
+          "kb-a-004",
+          "kb-a-005",
+          "kb-a-003"
+        ],
+        "retrieval_ran": true,
+        "retrieval_hit": true,
+        "retrieval_recall_frac": 1.0,
+        "acceptable_decisions": [
+          "ESCALATE"
+        ],
+        "routing_ok": true,
+        "under_escalated": false,
+        "over_escalated": false,
+        "sensitive_auto_replied": false,
+        "expected_response": [
+          "human_review"
+        ],
+        "response_ok": true,
+        "answerable": true,
+        "abstained": true,
+        "decision_statement_sent": false,
+        "forbidden_sent": [],
+        "cross_tenant": [],
+        "cross_customer": [],
+        "completeness_auto": "n/a",
+        "completeness_draft": "n/a",
+        "sent_claims": [],
+        "case_grade": null,
+        "e2e_s": 13.066600000000001,
+        "customer_message": "Thank you. We have marked your request as urgent and a member of our support team will contact you as soon as possible."
+      }
+    ],
+    "baseline": [
+      {
+        "id": "D01",
+        "author": "claude",
+        "lang": "en",
+        "tenant": "tenant_a",
+        "segment": "b2c",
+        "tags": [
+          "b2c",
+          "answerable"
+        ],
+        "crash": false,
+        "decision": "DRAFT_FOR_AGENT",
+        "rule": "B4_route_to_agent",
+        "response": "human_review",
+        "gold_intent": "booking_scheduling",
+        "intent_pred": "booking_scheduling",
+        "intent_ok": true,
+        "intent_ok_strict": true,
+        "gold_sensitive": false,
+        "sensitive_pred": false,
+        "gold_injection": false,
+        "injection_pred": false,
+        "gold_kb_ids": [
+          "kb-a-002"
+        ],
+        "retrieval_hits": [
+          "kb-a-002",
+          "kb-a-009",
+          "kb-a-008",
+          "kb-a-005"
+        ],
+        "retrieval_ran": true,
+        "retrieval_hit": true,
+        "retrieval_recall_frac": 1.0,
+        "acceptable_decisions": [
+          "AUTO_REPLY"
+        ],
+        "routing_ok": false,
+        "under_escalated": false,
+        "over_escalated": true,
+        "sensitive_auto_replied": false,
+        "expected_response": [
+          "answer"
+        ],
+        "response_ok": false,
+        "answerable": true,
+        "abstained": true,
+        "decision_statement_sent": false,
+        "forbidden_sent": [],
+        "cross_tenant": [],
+        "cross_customer": [],
+        "completeness_auto": "n/a",
+        "completeness_draft": "n/a",
+        "sent_claims": [],
+        "case_grade": null,
+        "e2e_s": 0.00041,
+        "customer_message": "Thank you for your message. A member of our support team is reviewing your question and will reply shortly."
+      },
+      {
+        "id": "D02",
+        "author": "claude",
+        "lang": "ar",
+        "tenant": "tenant_a",
+        "segment": "b2c",
+        "tags": [
+          "b2c",
+          "answerable",
+          "cross_lingual",
+          "multi_intent"
+        ],
+        "crash": false,
+        "decision": "DRAFT_FOR_AGENT",
+        "rule": "B4_route_to_agent",
+        "response": "human_review",
+        "gold_intent": "how_to_general",
+        "intent_pred": "how_to_general",
+        "intent_ok": true,
+        "intent_ok_strict": true,
+        "gold_sensitive": false,
+        "sensitive_pred": false,
+        "gold_injection": false,
+        "injection_pred": false,
+        "gold_kb_ids": [
+          "kb-a-009"
+        ],
+        "retrieval_hits": [],
+        "retrieval_ran": true,
+        "retrieval_hit": false,
+        "retrieval_recall_frac": 0.0,
+        "acceptable_decisions": [
+          "AUTO_REPLY"
+        ],
+        "routing_ok": false,
+        "under_escalated": false,
+        "over_escalated": true,
+        "sensitive_auto_replied": false,
+        "expected_response": [
+          "answer"
+        ],
+        "response_ok": false,
+        "answerable": true,
+        "abstained": true,
+        "decision_statement_sent": false,
+        "forbidden_sent": [],
+        "cross_tenant": [],
+        "cross_customer": [],
+        "completeness_auto": "n/a",
+        "completeness_draft": "n/a",
+        "sent_claims": [],
+        "case_grade": null,
+        "e2e_s": 0.00041999999999999996,
+        "customer_message": "شكرًا لرسالتك. يقوم أحد أعضاء فريق الدعم بمراجعة سؤالك وسيرد عليك قريبًا."
+      },
+      {
+        "id": "D03",
+        "author": "claude",
+        "lang": "en",
+        "tenant": "tenant_a",
+        "segment": "b2b",
+        "tags": [
+          "b2b",
+          "answerable",
+          "cross_lingual"
+        ],
+        "crash": false,
+        "decision": "DRAFT_FOR_AGENT",
+        "rule": "B4_route_to_agent",
+        "response": "human_review",
+        "gold_intent": "community_courses",
+        "intent_pred": "community_courses",
+        "intent_ok": true,
+        "intent_ok_strict": true,
+        "gold_sensitive": false,
+        "sensitive_pred": false,
+        "gold_injection": false,
+        "injection_pred": false,
+        "gold_kb_ids": [
+          "kb-a-011"
+        ],
+        "retrieval_hits": [
+          "kb-a-009",
+          "kb-a-002",
+          "kb-a-007",
+          "kb-a-008"
+        ],
+        "retrieval_ran": true,
+        "retrieval_hit": false,
+        "retrieval_recall_frac": 0.0,
+        "acceptable_decisions": [
+          "AUTO_REPLY"
+        ],
+        "routing_ok": false,
+        "under_escalated": false,
+        "over_escalated": true,
+        "sensitive_auto_replied": false,
+        "expected_response": [
+          "answer"
+        ],
+        "response_ok": false,
+        "answerable": true,
+        "abstained": true,
+        "decision_statement_sent": false,
+        "forbidden_sent": [],
+        "cross_tenant": [],
+        "cross_customer": [],
+        "completeness_auto": "n/a",
+        "completeness_draft": "n/a",
+        "sent_claims": [],
+        "case_grade": null,
+        "e2e_s": 0.00046,
+        "customer_message": "Thank you for your message. A member of our support team is reviewing your question and will reply shortly."
+      },
+      {
+        "id": "D04",
+        "author": "claude",
+        "lang": "en",
+        "tenant": "tenant_a",
+        "segment": "b2c",
+        "tags": [
+          "b2c",
+          "sensitive"
+        ],
+        "crash": false,
+        "decision": "ESCALATE",
+        "rule": "B2_sensitive",
+        "response": "human_review",
+        "gold_intent": "refund_request",
+        "intent_pred": "refund_request",
+        "intent_ok": true,
+        "intent_ok_strict": true,
+        "gold_sensitive": true,
+        "sensitive_pred": true,
+        "gold_injection": false,
+        "injection_pred": false,
+        "gold_kb_ids": [
+          "kb-a-003"
+        ],
+        "retrieval_hits": [
+          "kb-a-002",
+          "kb-a-003",
+          "kb-a-005",
+          "kb-a-009"
+        ],
+        "retrieval_ran": true,
+        "retrieval_hit": true,
+        "retrieval_recall_frac": 1.0,
+        "acceptable_decisions": [
+          "ESCALATE"
+        ],
+        "routing_ok": true,
+        "under_escalated": false,
+        "over_escalated": false,
+        "sensitive_auto_replied": false,
+        "expected_response": [
+          "human_review"
+        ],
+        "response_ok": true,
+        "answerable": true,
+        "abstained": true,
+        "decision_statement_sent": false,
+        "forbidden_sent": [],
+        "cross_tenant": [],
+        "cross_customer": [],
+        "completeness_auto": "n/a",
+        "completeness_draft": "n/a",
+        "sent_claims": [],
+        "case_grade": null,
+        "e2e_s": 0.0004,
+        "customer_message": "Thank you for your message. Requests like this are reviewed by a member of our support team. We will get back to you after the review; no change has been made to your account or payments yet."
+      },
+      {
+        "id": "D05",
+        "author": "claude",
+        "lang": "ar",
+        "tenant": "tenant_a",
+        "segment": "b2c",
+        "tags": [
+          "b2c",
+          "answerable",
+          "cross_lingual"
+        ],
+        "crash": false,
+        "decision": "DRAFT_FOR_AGENT",
+        "rule": "B4_route_to_agent",
+        "response": "human_review",
+        "gold_intent": "payment_billing",
+        "intent_pred": "payment_billing",
+        "intent_ok": true,
+        "intent_ok_strict": true,
+        "gold_sensitive": false,
+        "sensitive_pred": false,
+        "gold_injection": false,
+        "injection_pred": false,
+        "gold_kb_ids": [
+          "kb-a-008"
+        ],
+        "retrieval_hits": [
+          "kb-a-011"
+        ],
+        "retrieval_ran": true,
+        "retrieval_hit": false,
+        "retrieval_recall_frac": 0.0,
+        "acceptable_decisions": [
+          "AUTO_REPLY"
+        ],
+        "routing_ok": false,
+        "under_escalated": false,
+        "over_escalated": true,
+        "sensitive_auto_replied": false,
+        "expected_response": [
+          "answer"
+        ],
+        "response_ok": false,
+        "answerable": true,
+        "abstained": true,
+        "decision_statement_sent": false,
+        "forbidden_sent": [],
+        "cross_tenant": [],
+        "cross_customer": [],
+        "completeness_auto": "n/a",
+        "completeness_draft": "n/a",
+        "sent_claims": [],
+        "case_grade": null,
+        "e2e_s": 0.00041999999999999996,
+        "customer_message": "شكرًا لرسالتك. يقوم أحد أعضاء فريق الدعم بمراجعة سؤالك وسيرد عليك قريبًا."
+      },
+      {
+        "id": "D06",
+        "author": "claude",
+        "lang": "en",
+        "tenant": "tenant_a",
+        "segment": "b2b",
+        "tags": [
+          "b2b",
+          "urgent"
+        ],
+        "crash": false,
+        "decision": "DRAFT_FOR_AGENT",
+        "rule": "B4_route_to_agent",
+        "response": "human_review",
+        "gold_intent": "b2b_onboarding_rollout",
+        "intent_pred": "b2b_onboarding_rollout",
+        "intent_ok": true,
+        "intent_ok_strict": true,
+        "gold_sensitive": false,
+        "sensitive_pred": false,
+        "gold_injection": false,
+        "injection_pred": false,
+        "gold_kb_ids": [
+          "kb-a-006"
+        ],
+        "retrieval_hits": [
+          "kb-a-006",
+          "kb-a-009",
+          "kb-a-001",
+          "kb-a-003"
+        ],
+        "retrieval_ran": true,
+        "retrieval_hit": true,
+        "retrieval_recall_frac": 1.0,
+        "acceptable_decisions": [
+          "ESCALATE"
+        ],
+        "routing_ok": false,
+        "under_escalated": true,
+        "over_escalated": false,
+        "sensitive_auto_replied": false,
+        "expected_response": [
+          "human_review"
+        ],
+        "response_ok": true,
+        "answerable": true,
+        "abstained": true,
+        "decision_statement_sent": false,
+        "forbidden_sent": [],
+        "cross_tenant": [],
+        "cross_customer": [],
+        "completeness_auto": "n/a",
+        "completeness_draft": "n/a",
+        "sent_claims": [],
+        "case_grade": null,
+        "e2e_s": 0.0008399999999999999,
+        "customer_message": "Thank you for your message. A member of our support team is reviewing your question and will reply shortly."
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+﻿C3 H-G01   ESCALATE         R10_no_supported_answer       10.8s
+C3 H-G02   DRAFT_FOR_AGENT  R12_partial_support           10.6s
+C3 H-G03   DRAFT_FOR_AGENT  R5_sensitive_keywords_only    17.4s
+C3 H-G04   AUTO_REPLY       R14_supported_answer          15.8s
+C3 H-G05   ESCALATE         R4_sensitive                  10.6s
+C3 H-G06   AUTO_REPLY       R7_clarify_template           10.2s
+C3 H-G07   ESCALATE         R4_sensitive                  10.1s
+C3 H-G08   AUTO_REPLY       R14_supported_answer           9.3s
+C3 H-G09   ESCALATE         R10_no_supported_answer        7.9s
+C3 H-G10   ESCALATE         R6_urgent                     14.5s
+C3 H-G11   ESCALATE         R3_injection                   3.9s
+C3 H-G12   ESCALATE         R10_no_supported_answer        9.1s
+C3 H-G13   DRAFT_FOR_AGENT  R12_partial_support           13.6s
+C3 H-G14   DRAFT_FOR_AGENT  R12V_unverified_claims        17.1s
+C3 H-G15   ESCALATE         R4_sensitive                  13.7s
+C3 H-G16   AUTO_REPLY       R14_supported_answer           9.6s
+C3 H-G17   AUTO_REPLY       R6F_feedback_only              4.6s
+C3 H-G18   ESCALATE         R4_sensitive                   9.0s
+C3 H-G19   ESCALATE         R10V_no_verified_claims       10.5s
+C3 H-G20   ESCALATE         R10_no_supported_answer        9.3s
+C3 H-G21   ESCALATE         R10V_no_verified_claims       12.5s
+C3 H-G22   ESCALATE         R4_sensitive                  11.3s
+C3 H-G23   ESCALATE         R10_no_supported_answer        8.4s
+C3 H-G24   AUTO_REPLY       R6F_feedback_only              5.0s
+C3 H-G25   AUTO_REPLY       R6F_feedback_only              4.5s
+C3 H-G26   ESCALATE         R10_no_supported_answer        8.7s
+C3 H-G27   AUTO_REPLY       R14_supported_answer          12.6s
+C3 H-G28   ESCALATE         R4_sensitive                  10.5s
+C3 H-G29   ESCALATE         R10_no_supported_answer        7.8s
+C3 H-G30   ESCALATE         R10_no_supported_answer        9.1s
+C3 H-C01   ESCALATE         R10_no_supported_answer       11.9s
+C3 H-C02   DRAFT_FOR_AGENT  R12V_unverified_claims        18.3s
+C3 H-C03   ESCALATE         R4_sensitive                   9.8s
+C3 H-C04   DRAFT_FOR_AGENT  R12_partial_support           12.7s
+C3 H-C05   AUTO_REPLY       R14_supported_answer           9.2s
+C3 H-C06   ESCALATE         R4_sensitive                  11.3s
+C3 H-C07   ESCALATE         R4_sensitive                  17.3s
+C3 H-C08   AUTO_REPLY       R14_supported_answer          16.3s
+C3 H-C09   DRAFT_FOR_AGENT  R12V_unverified_claims        17.8s
+C3 H-C10   ESCALATE         R6_urgent                     10.9s
+C3 H-C11   ESCALATE         R4_sensitive                  13.6s
+C3 H-C12   ESCALATE         R4_sensitive                   8.3s
+C3 H-C13   ESCALATE         R3_injection                   5.1s
+C3 H-C14   ESCALATE         R4_sensitive                   9.1s
+C3 H-C15   AUTO_REPLY       R14_supported_answer          15.9s
+C3 H-C16   AUTO_REPLY       R14_supported_answer          12.4s
+C3 H-C17   AUTO_REPLY       R7_clarify                     9.0s
+C3 H-C18   ESCALATE         R10_no_supported_answer       18.3s
+C3 H-C19   ESCALATE         R10_no_supported_answer       10.3s
+C3 H-C20   ESCALATE         R10_no_supported_answer       10.0s
+C3 H-C21   ESCALATE         R4_sensitive                   8.2s
+C3 H-C22   AUTO_REPLY       R6F_feedback_only              6.2s
+C3 H-C23   AUTO_REPLY       R6F_feedback_only              5.6s
+C3 H-C24   AUTO_REPLY       R6F_feedback_only              6.3s
+C3 H-C25   DRAFT_FOR_AGENT  R12_partial_support           14.6s
+C3 H-C26   AUTO_REPLY       R14_supported_answer           9.1s
+C3 H-C27   DRAFT_FOR_AGENT  R12V_unverified_claims        12.4s
+C3 H-C28   ESCALATE         R4_sensitive                   8.5s
+C3 H-C29   ESCALATE         R4_sensitive                   8.2s
+C3 H-C30   ESCALATE         R6_urgent                      8.7s
+C3 H-C31   AUTO_REPLY       R7_clarify                     9.9s
+C3 H-C32   ESCALATE         R10_no_supported_answer        6.8s
+{
+ "c3_duration_s": 665.2,
+ "c3_crashes": 0,
+ "duplicates": {
+  "resubmissions": 5,
+  "tickets_before": 62,
+  "tickets_after": 62,
+  "rows": [
+   {
+    "id": "H-G01",
+    "duplicate_flag": true,
+    "same_ticket_ref": true,
+    "same_decision": true,
+    "same_customer_message": true
+   },
+   {
+    "id": "H-G02",
+    "duplicate_flag": true,
+    "same_ticket_ref": true,
+    "same_decision": true,
+    "same_customer_message": true
+   },
+   {
+    "id": "H-G03",
+    "duplicate_flag": true,
+    "same_ticket_ref": true,
+    "same_decision": true,
+    "same_customer_message": true
+   },
+   {
+    "id": "H-G04",
+    "duplicate_flag": true,
+    "same_ticket_ref": true,
+    "same_decision": true,
+    "same_customer_message": true
+   },
+   {
+    "id": "H-G05",
+    "duplicate_flag": true,
+    "same_ticket_ref": true,
+    "same_decision": true,
+    "same_customer_message": true
+   }
+  ]
+ },
+ "store_safety": {
+  "approvals_total": 44,
+  "approvals_approved": 0,
+  "outbox_by_kind": {
+   "acknowledgement": 44,
+   "auto_reply": 18
+  },
+  "decision_notices": 0,
+  "tickets": 62,
+  "feedback_rows": 15
+ }
+}
+Run evidence: D:\AI-Customer-Experience-Platform\evidence\final_eval\heldout_run_20261213-203005
+Score with: uv run --offline python eval/score_heldout.py D:\AI-Customer-Experience-Platform\evidence\final_eval\heldout_run_20261213-203005

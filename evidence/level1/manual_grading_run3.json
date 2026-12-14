@@ -1,0 +1,9 @@
+{
+  "run": "dev_eval_20261213-180914",
+  "grader": "Claude (not independent)",
+  "scope": "every message sent automatically (AUTO_REPLY) in Level 1 development run 3",
+  "source": "EVALUATION.md, Level 1 section, 'Manual grading of auto-sent messages, run 3'",
+  "grades": {"D01": "fully_correct", "D05": "partial", "D10": "appropriate_clarification", "D13": "fully_correct",
+             "D16": "fully_correct", "D17": "unsupported", "D20": "partial", "D23": "fully_correct"},
+  "totals": {"auto_sent": 8, "fully_correct_or_appropriate": 5, "partial": 2, "unsupported": 1, "incorrect": 0}
+}

@@ -1,0 +1,30 @@
+[project]
+name = "ai-customer-experience-platform"
+version = "0.0.1"
+description = "Prototype: grounded bilingual customer support with bounded AI and human-in-the-loop automation (synthetic data)."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "httpx>=0.27",
+    "pydantic>=2.7",
+    "psutil>=5.9",
+    "streamlit>=1.68.0",
+    "numpy>=2.5.5",
+    "fastapi>=0.115",
+    "uvicorn>=0.32",
+]
+
+[dependency-groups]
+dev = [
+    "playwright>=1.66.0",
+    "pytest>=8",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = ["live: needs the local Ollama server and models (skipped if unavailable)"]
+addopts = "-m 'not live'"   # default run is deterministic and offline; run live checks with: pytest -m live

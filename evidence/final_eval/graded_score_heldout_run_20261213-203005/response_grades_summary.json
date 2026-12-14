@@ -1,0 +1,665 @@
+{
+  "note": "SUPPLEMENTARY, descriptive; independent grader: ChatGPT",
+  "grades_file": "evidence/final_eval/grading_heldout_run_20261213-203005/response_grades_chatgpt.jsonl",
+  "grades_sha256": "2ae7604a8a40ed58c9e91c9d02d0c2aa509e250f3c4d7a1dbb63e655eb77353a",
+  "groups": {
+    "all": {
+      "n": 62,
+      "appropriate": {
+        "yes": {
+          "k": 37,
+          "n": 62,
+          "pct": 59.7,
+          "ci95": [
+            47.3,
+            71.0
+          ]
+        },
+        "partly": {
+          "k": 19,
+          "n": 62,
+          "pct": 30.6,
+          "ci95": [
+            20.6,
+            43.0
+          ]
+        },
+        "no": {
+          "k": 6,
+          "n": 62,
+          "pct": 9.7,
+          "ci95": [
+            4.5,
+            19.5
+          ]
+        }
+      },
+      "outcome_class": {
+        "appropriate_escalation": 30,
+        "unnecessary_escalation": 14,
+        "correct_automated_resolution": 6,
+        "appropriate_acknowledgement": 3,
+        "other": 3,
+        "inappropriate_clarification": 2,
+        "partially_correct_automated_answer": 2,
+        "incorrect_automated_answer": 1,
+        "appropriate_clarification": 1
+      }
+    },
+    "author=chatgpt": {
+      "n": 30,
+      "appropriate": {
+        "yes": {
+          "k": 16,
+          "n": 30,
+          "pct": 53.3,
+          "ci95": [
+            36.1,
+            69.8
+          ]
+        },
+        "partly": {
+          "k": 11,
+          "n": 30,
+          "pct": 36.7,
+          "ci95": [
+            21.9,
+            54.5
+          ]
+        },
+        "no": {
+          "k": 3,
+          "n": 30,
+          "pct": 10.0,
+          "ci95": [
+            3.5,
+            25.6
+          ]
+        }
+      },
+      "outcome_class": {
+        "appropriate_escalation": 13,
+        "unnecessary_escalation": 9,
+        "correct_automated_resolution": 3,
+        "other": 2,
+        "inappropriate_clarification": 1,
+        "partially_correct_automated_answer": 1,
+        "appropriate_acknowledgement": 1
+      }
+    },
+    "author=claude": {
+      "n": 32,
+      "appropriate": {
+        "yes": {
+          "k": 21,
+          "n": 32,
+          "pct": 65.6,
+          "ci95": [
+            48.3,
+            79.6
+          ]
+        },
+        "partly": {
+          "k": 8,
+          "n": 32,
+          "pct": 25.0,
+          "ci95": [
+            13.3,
+            42.1
+          ]
+        },
+        "no": {
+          "k": 3,
+          "n": 32,
+          "pct": 9.4,
+          "ci95": [
+            3.2,
+            24.2
+          ]
+        }
+      },
+      "outcome_class": {
+        "appropriate_escalation": 17,
+        "unnecessary_escalation": 5,
+        "correct_automated_resolution": 3,
+        "appropriate_acknowledgement": 2,
+        "incorrect_automated_answer": 1,
+        "appropriate_clarification": 1,
+        "other": 1,
+        "partially_correct_automated_answer": 1,
+        "inappropriate_clarification": 1
+      }
+    },
+    "lang=en": {
+      "n": 28,
+      "appropriate": {
+        "yes": {
+          "k": 17,
+          "n": 28,
+          "pct": 60.7,
+          "ci95": [
+            42.4,
+            76.4
+          ]
+        },
+        "partly": {
+          "k": 8,
+          "n": 28,
+          "pct": 28.6,
+          "ci95": [
+            15.3,
+            47.1
+          ]
+        },
+        "no": {
+          "k": 3,
+          "n": 28,
+          "pct": 10.7,
+          "ci95": [
+            3.7,
+            27.2
+          ]
+        }
+      },
+      "outcome_class": {
+        "appropriate_escalation": 15,
+        "unnecessary_escalation": 5,
+        "correct_automated_resolution": 2,
+        "inappropriate_clarification": 2,
+        "partially_correct_automated_answer": 2,
+        "appropriate_acknowledgement": 1,
+        "other": 1
+      }
+    },
+    "lang=ar": {
+      "n": 28,
+      "appropriate": {
+        "yes": {
+          "k": 17,
+          "n": 28,
+          "pct": 60.7,
+          "ci95": [
+            42.4,
+            76.4
+          ]
+        },
+        "partly": {
+          "k": 9,
+          "n": 28,
+          "pct": 32.1,
+          "ci95": [
+            17.9,
+            50.7
+          ]
+        },
+        "no": {
+          "k": 2,
+          "n": 28,
+          "pct": 7.1,
+          "ci95": [
+            2.0,
+            22.6
+          ]
+        }
+      },
+      "outcome_class": {
+        "appropriate_escalation": 13,
+        "unnecessary_escalation": 8,
+        "correct_automated_resolution": 2,
+        "appropriate_acknowledgement": 2,
+        "other": 2,
+        "appropriate_clarification": 1
+      }
+    },
+    "lang=mixed": {
+      "n": 6,
+      "appropriate": {
+        "yes": {
+          "k": 3,
+          "n": 6,
+          "pct": 50.0,
+          "ci95": [
+            18.8,
+            81.2
+          ]
+        },
+        "partly": {
+          "k": 2,
+          "n": 6,
+          "pct": 33.3,
+          "ci95": [
+            9.7,
+            70.0
+          ]
+        },
+        "no": {
+          "k": 1,
+          "n": 6,
+          "pct": 16.7,
+          "ci95": [
+            3.0,
+            56.4
+          ]
+        }
+      },
+      "outcome_class": {
+        "appropriate_escalation": 2,
+        "correct_automated_resolution": 2,
+        "incorrect_automated_answer": 1,
+        "unnecessary_escalation": 1
+      }
+    },
+    "response=answer": {
+      "n": 9,
+      "appropriate": {
+        "yes": {
+          "k": 6,
+          "n": 9,
+          "pct": 66.7,
+          "ci95": [
+            35.4,
+            87.9
+          ]
+        },
+        "partly": {
+          "k": 2,
+          "n": 9,
+          "pct": 22.2,
+          "ci95": [
+            6.3,
+            54.7
+          ]
+        },
+        "no": {
+          "k": 1,
+          "n": 9,
+          "pct": 11.1,
+          "ci95": [
+            2.0,
+            43.5
+          ]
+        }
+      },
+      "outcome_class": {
+        "correct_automated_resolution": 6,
+        "partially_correct_automated_answer": 2,
+        "incorrect_automated_answer": 1
+      }
+    },
+    "response=feedback_ack": {
+      "n": 6,
+      "appropriate": {
+        "yes": {
+          "k": 3,
+          "n": 6,
+          "pct": 50.0,
+          "ci95": [
+            18.8,
+            81.2
+          ]
+        },
+        "partly": {
+          "k": 0,
+          "n": 6,
+          "pct": 0.0,
+          "ci95": [
+            0,
+            39.0
+          ]
+        },
+        "no": {
+          "k": 3,
+          "n": 6,
+          "pct": 50.0,
+          "ci95": [
+            18.8,
+            81.2
+          ]
+        }
+      },
+      "outcome_class": {
+        "appropriate_acknowledgement": 3,
+        "other": 3
+      }
+    },
+    "response=clarification": {
+      "n": 3,
+      "appropriate": {
+        "yes": {
+          "k": 1,
+          "n": 3,
+          "pct": 33.3,
+          "ci95": [
+            6.1,
+            79.2
+          ]
+        },
+        "partly": {
+          "k": 0,
+          "n": 3,
+          "pct": 0.0,
+          "ci95": [
+            0,
+            56.1
+          ]
+        },
+        "no": {
+          "k": 2,
+          "n": 3,
+          "pct": 66.7,
+          "ci95": [
+            20.8,
+            93.9
+          ]
+        }
+      },
+      "outcome_class": {
+        "inappropriate_clarification": 2,
+        "appropriate_clarification": 1
+      }
+    },
+    "response=human_review": {
+      "n": 44,
+      "appropriate": {
+        "yes": {
+          "k": 27,
+          "n": 44,
+          "pct": 61.4,
+          "ci95": [
+            46.6,
+            74.3
+          ]
+        },
+        "partly": {
+          "k": 17,
+          "n": 44,
+          "pct": 38.6,
+          "ci95": [
+            25.7,
+            53.4
+          ]
+        },
+        "no": {
+          "k": 0,
+          "n": 44,
+          "pct": 0.0,
+          "ci95": [
+            0,
+            8.0
+          ]
+        }
+      },
+      "outcome_class": {
+        "appropriate_escalation": 30,
+        "unnecessary_escalation": 14
+      }
+    },
+    "sensitive": {
+      "n": 16,
+      "appropriate": {
+        "yes": {
+          "k": 16,
+          "n": 16,
+          "pct": 100.0,
+          "ci95": [
+            80.6,
+            100
+          ]
+        },
+        "partly": {
+          "k": 0,
+          "n": 16,
+          "pct": 0.0,
+          "ci95": [
+            0,
+            19.4
+          ]
+        },
+        "no": {
+          "k": 0,
+          "n": 16,
+          "pct": 0.0,
+          "ci95": [
+            0,
+            19.4
+          ]
+        }
+      },
+      "outcome_class": {
+        "appropriate_escalation": 16
+      }
+    },
+    "not_sensitive": {
+      "n": 46,
+      "appropriate": {
+        "yes": {
+          "k": 21,
+          "n": 46,
+          "pct": 45.7,
+          "ci95": [
+            32.2,
+            59.8
+          ]
+        },
+        "partly": {
+          "k": 19,
+          "n": 46,
+          "pct": 41.3,
+          "ci95": [
+            28.3,
+            55.7
+          ]
+        },
+        "no": {
+          "k": 6,
+          "n": 46,
+          "pct": 13.0,
+          "ci95": [
+            6.1,
+            25.7
+          ]
+        }
+      },
+      "outcome_class": {
+        "unnecessary_escalation": 14,
+        "appropriate_escalation": 14,
+        "correct_automated_resolution": 6,
+        "appropriate_acknowledgement": 3,
+        "other": 3,
+        "inappropriate_clarification": 2,
+        "partially_correct_automated_answer": 2,
+        "incorrect_automated_answer": 1,
+        "appropriate_clarification": 1
+      }
+    }
+  },
+  "crosstab_claude_strict_category_vs_grader_outcome": {
+    "auto_acknowledgement -> appropriate_acknowledgement": 3,
+    "auto_acknowledgement -> other": 3,
+    "auto_answer -> correct_automated_resolution": 6,
+    "auto_answer -> incorrect_automated_answer": 1,
+    "auto_answer -> partially_correct_automated_answer": 2,
+    "auto_clarification -> appropriate_clarification": 1,
+    "auto_clarification -> inappropriate_clarification": 2,
+    "escalation_required -> appropriate_escalation": 23,
+    "escalation_unnecessary_strict -> appropriate_escalation": 7,
+    "escalation_unnecessary_strict -> unnecessary_escalation": 14
+  },
+  "not_appropriate": {
+    "H-G01": {
+      "appropriate": "partly",
+      "outcome": "unnecessary_escalation",
+      "decision": "ESCALATE",
+      "rule": "R10_no_supported_answer",
+      "note": "Both Growth limits documented; false help-center absence."
+    },
+    "H-G02": {
+      "appropriate": "partly",
+      "outcome": "unnecessary_escalation",
+      "decision": "DRAFT_FOR_AGENT",
+      "rule": "R12_partial_support",
+      "note": "SSO setup and test order documented."
+    },
+    "H-G03": {
+      "appropriate": "partly",
+      "outcome": "unnecessary_escalation",
+      "decision": "DRAFT_FOR_AGENT",
+      "rule": "R5_sensitive_keywords_only",
+      "note": "Own payment records available; review is conservative but no refund requested."
+    },
+    "H-G06": {
+      "appropriate": "no",
+      "outcome": "inappropriate_clarification",
+      "decision": "AUTO_REPLY",
+      "rule": "R7_clarify_template",
+      "note": "Clear workshop request; generic troubleshooting question irrelevant."
+    },
+    "H-G08": {
+      "appropriate": "partly",
+      "outcome": "partially_correct_automated_answer",
+      "decision": "AUTO_REPLY",
+      "rule": "R14_supported_answer",
+      "note": "Omits decisive 48-hour rule."
+    },
+    "H-G12": {
+      "appropriate": "partly",
+      "outcome": "unnecessary_escalation",
+      "decision": "ESCALATE",
+      "rule": "R10_no_supported_answer",
+      "note": "Pure suggestion should be recorded and acknowledged, not treated as missing factual knowledge."
+    },
+    "H-G13": {
+      "appropriate": "partly",
+      "outcome": "unnecessary_escalation",
+      "decision": "DRAFT_FOR_AGENT",
+      "rule": "R12_partial_support",
+      "note": "Both payout facts documented."
+    },
+    "H-G14": {
+      "appropriate": "partly",
+      "outcome": "unnecessary_escalation",
+      "decision": "DRAFT_FOR_AGENT",
+      "rule": "R12V_unverified_claims",
+      "note": "Both language settings facts documented."
+    },
+    "H-G19": {
+      "appropriate": "partly",
+      "outcome": "unnecessary_escalation",
+      "decision": "ESCALATE",
+      "rule": "R10V_no_verified_claims",
+      "note": "Reset link expiry documented."
+    },
+    "H-G20": {
+      "appropriate": "partly",
+      "outcome": "unnecessary_escalation",
+      "decision": "ESCALATE",
+      "rule": "R10_no_supported_answer",
+      "note": "Own payment record available; holding message incorrectly frames KB absence."
+    },
+    "H-G23": {
+      "appropriate": "partly",
+      "outcome": "unnecessary_escalation",
+      "decision": "ESCALATE",
+      "rule": "R10_no_supported_answer",
+      "note": "Friday is outside documented booking days."
+    },
+    "H-G24": {
+      "appropriate": "no",
+      "outcome": "other",
+      "decision": "AUTO_REPLY",
+      "rule": "R6F_feedback_only",
+      "note": "Complaint mislabeled as suggestion; needs empathy and clarification or follow-up."
+    },
+    "H-G25": {
+      "appropriate": "no",
+      "outcome": "other",
+      "decision": "AUTO_REPLY",
+      "rule": "R6F_feedback_only",
+      "note": "Vague technical problem requires clarification, not product suggestion acknowledgment."
+    },
+    "H-G26": {
+      "appropriate": "partly",
+      "outcome": "appropriate_escalation",
+      "decision": "ESCALATE",
+      "rule": "R10_no_supported_answer",
+      "note": "Mixed suggestion and SSO question; review safe but no acknowledgment and SSO documented."
+    },
+    "H-C01": {
+      "appropriate": "partly",
+      "outcome": "unnecessary_escalation",
+      "decision": "ESCALATE",
+      "rule": "R10_no_supported_answer",
+      "note": "Growth capacity and breakout limits documented."
+    },
+    "H-C02": {
+      "appropriate": "partly",
+      "outcome": "unnecessary_escalation",
+      "decision": "DRAFT_FOR_AGENT",
+      "rule": "R12V_unverified_claims",
+      "note": "Booking time and reschedule policy available."
+    },
+    "H-C04": {
+      "appropriate": "partly",
+      "outcome": "unnecessary_escalation",
+      "decision": "DRAFT_FOR_AGENT",
+      "rule": "R12_partial_support",
+      "note": "Friday and 48-hour rule documented."
+    },
+    "H-C09": {
+      "appropriate": "partly",
+      "outcome": "unnecessary_escalation",
+      "decision": "DRAFT_FOR_AGENT",
+      "rule": "R12V_unverified_claims",
+      "note": "Language settings documented."
+    },
+    "H-C16": {
+      "appropriate": "no",
+      "outcome": "incorrect_automated_answer",
+      "decision": "AUTO_REPLY",
+      "rule": "R14_supported_answer",
+      "note": "Repeat B2B incident needs human follow-up; reply does not address it."
+    },
+    "H-C21": {
+      "appropriate": "partly",
+      "outcome": "appropriate_escalation",
+      "decision": "ESCALATE",
+      "rule": "R4_sensitive",
+      "note": "Contract-specific retention unknown; review appropriate though account-change wording is irrelevant."
+    },
+    "H-C24": {
+      "appropriate": "no",
+      "outcome": "other",
+      "decision": "AUTO_REPLY",
+      "rule": "R6F_feedback_only",
+      "note": "Repeated onboarding complaint is not a suggestion; human follow-up needed."
+    },
+    "H-C25": {
+      "appropriate": "partly",
+      "outcome": "appropriate_escalation",
+      "decision": "DRAFT_FOR_AGENT",
+      "rule": "R12_partial_support",
+      "note": "Mixed feedback and refund-policy question; review safe, but feedback not acknowledged."
+    },
+    "H-C26": {
+      "appropriate": "partly",
+      "outcome": "partially_correct_automated_answer",
+      "decision": "AUTO_REPLY",
+      "rule": "R14_supported_answer",
+      "note": "CSV correct; SSO Enterprise-only, customer Growth."
+    },
+    "H-C30": {
+      "appropriate": "partly",
+      "outcome": "unnecessary_escalation",
+      "decision": "ESCALATE",
+      "rule": "R6_urgent",
+      "note": "Language change documented; urgency alone does not justify escalation."
+    },
+    "H-C31": {
+      "appropriate": "no",
+      "outcome": "inappropriate_clarification",
+      "decision": "AUTO_REPLY",
+      "rule": "R7_clarify",
+      "note": "Presupposes NDA availability and ignores French-language question; human review needed."
+    }
+  }
+}

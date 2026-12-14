@@ -1,0 +1,147 @@
+{
+  "run": "ui_journeys_20261213-212940",
+  "browser": "Microsoft Edge (installed), headless, Playwright",
+  "passed": 12,
+  "total": 12,
+  "journeys": [
+    {
+      "id": "J01",
+      "title": "Start page loads; services are shown as healthy",
+      "status": "pass",
+      "seconds": 4.8,
+      "facts": [
+        "OK  sidebar shows API online",
+        "OK  sidebar shows the model server as ready",
+        "OK  synthetic-data notice visible"
+      ],
+      "error": null
+    },
+    {
+      "id": "J02",
+      "title": "Customer asks an English how-to question and gets an automated, grounded answer",
+      "status": "pass",
+      "seconds": 19.6,
+      "facts": [
+        "OK  reply explains rescheduling",
+        "OK  no internal rule, decision or source ids in customer view"
+      ],
+      "error": null
+    },
+    {
+      "id": "J03",
+      "title": "Customer writes in Egyptian Arabic; the reply is shown right-to-left",
+      "status": "pass",
+      "seconds": 16.1,
+      "facts": [
+        "OK  reply rendered with dir=rtl"
+      ],
+      "error": null
+    },
+    {
+      "id": "J04",
+      "title": "Customer requests a refund: acknowledged, no decision promised, routed to a person",
+      "status": "pass",
+      "seconds": 13.1,
+      "facts": [
+        "OK  no refund promise in the reply",
+        "OK  reply says a person will review"
+      ],
+      "error": null
+    },
+    {
+      "id": "J05",
+      "title": "Customer sends a product suggestion: recorded, no promise of implementation",
+      "status": "pass",
+      "seconds": 10.5,
+      "facts": [
+        "OK  acknowledgement says it was recorded",
+        "OK  does not imply the feature exists",
+        "OK  feedback row stored in the backend"
+      ],
+      "error": null
+    },
+    {
+      "id": "J06",
+      "title": "Customer sees only their own conversations",
+      "status": "pass",
+      "seconds": 3.1,
+      "facts": [
+        "OK  own tickets listed (9)",
+        "OK  none of 41 other customers' tickets shown"
+      ],
+      "error": null
+    },
+    {
+      "id": "J07",
+      "title": "Agent role: support pages only; workspace shows routing reason, evidence and classification",
+      "status": "pass",
+      "seconds": 4.4,
+      "facts": [
+        "OK  agent navigation hides management pages",
+        "OK  ticket detail sections present"
+      ],
+      "error": null
+    },
+    {
+      "id": "J08",
+      "title": "Agent edits and sends a reply; the customer sees it in the portal",
+      "status": "pass",
+      "seconds": 11.6,
+      "facts": [
+        "OK  a ticket waiting for a written reply exists",
+        "OK  TK-000015: edited reply in outbox",
+        "OK  customer portal shows the agent's reply"
+      ],
+      "error": null
+    },
+    {
+      "id": "J09",
+      "title": "Agent declines a refund request: a decision notice is recorded, nothing is executed",
+      "status": "pass",
+      "seconds": 8.1,
+      "facts": [
+        "OK  a refund review is waiting",
+        "OK  ticket status resolved_rejected",
+        "OK  simulated decision notice in outbox"
+      ],
+      "error": null
+    },
+    {
+      "id": "J10",
+      "title": "Manager dashboard figures match the stored data",
+      "status": "pass",
+      "seconds": 4.1,
+      "facts": [
+        "OK  total tickets 50 shown",
+        "OK  pending reviews 11 shown",
+        "OK  charts rendered"
+      ],
+      "error": null
+    },
+    {
+      "id": "J11",
+      "title": "Manager reviews feedback themes with ticket references and can download the report",
+      "status": "pass",
+      "seconds": 4.1,
+      "facts": [
+        "OK  12 feedback items shown",
+        "OK  hypotheses labelled as such",
+        "OK  report download"
+      ],
+      "error": null
+    },
+    {
+      "id": "J12",
+      "title": "Evaluation (graded held-out results, development tabs), activity and knowledge-base pages",
+      "status": "pass",
+      "seconds": 12.1,
+      "facts": [
+        "OK  held-out tab shows graded results, baseline and limitations",
+        "OK  development tab shown and labelled as development data",
+        "OK  active configuration shown",
+        "OK  knowledge base search works"
+      ],
+      "error": null
+    }
+  ]
+}

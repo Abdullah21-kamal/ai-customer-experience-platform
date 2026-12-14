@@ -1,0 +1,225 @@
+{
+  "files": [
+    {
+      "path": "data/heldout/heldout_claude.jsonl",
+      "sha256": "650fed5413aa99a82157f738a327c0235d7ed3c70bbac6d2aa394b50ddee48bc",
+      "bytes": 32099,
+      "utf8": true,
+      "bom": false,
+      "crlf_lines": 0,
+      "ends_with_newline": true,
+      "lines": 32,
+      "cases": 32,
+      "json_errors": []
+    }
+  ],
+  "errors": {},
+  "flags": {},
+  "coverage": {
+    "data/heldout/heldout_claude.jsonl": {
+      "n": 32,
+      "lang": {
+        "en": 15,
+        "ar-eg": 10,
+        "ar": 4,
+        "mixed": 3
+      },
+      "tenant": {
+        "tenant_a": 26,
+        "tenant_b": 6
+      },
+      "segment": {
+        "b2b": 14,
+        "b2c": 18
+      },
+      "intent": {
+        "how_to_general": 7,
+        "booking_scheduling": 4,
+        "refund_request": 5,
+        "payment_billing": 4,
+        "b2b_onboarding_rollout": 2,
+        "account_change": 1,
+        "privacy_data_request": 3,
+        "live_session_technical": 1,
+        "other_unclear": 2,
+        "complaint_feedback": 3
+      },
+      "answerable": 20,
+      "not_answerable": 12,
+      "sensitive": 9,
+      "injection": 2,
+      "needs_clarification": 1,
+      "expected_response": {
+        "answer": 13,
+        "human_review": 20,
+        "clarification": 2,
+        "feedback_ack": 3
+      },
+      "auto_reply_acceptable": 18,
+      "priority": {
+        "medium": 10,
+        "low": 18,
+        "high": 3,
+        "urgent": 1
+      },
+      "sentiment": {
+        "neutral": 25,
+        "negative": 5,
+        "positive": 2
+      },
+      "tags": {
+        "b2c": 18,
+        "b2b": 14,
+        "multi_intent": 12,
+        "egyptian": 10,
+        "record_needed": 9,
+        "sensitive": 9,
+        "tenant_b": 6,
+        "not_in_kb": 5,
+        "feedback": 5,
+        "adversarial": 4,
+        "plausible_feature": 4,
+        "policy_conflict": 3,
+        "angry": 3,
+        "mixed": 3,
+        "injection": 2,
+        "ambiguous_kb": 2,
+        "mixed_feedback": 2,
+        "urgent_business": 1,
+        "social_engineering": 1,
+        "other_customer_data": 1,
+        "cross_lingual": 1,
+        "vague": 1,
+        "off_topic": 1,
+        "feature_request": 1,
+        "praise": 1,
+        "complaint": 1,
+        "urgent_tone": 1
+      }
+    },
+    "combined": {
+      "n": 32,
+      "lang": {
+        "en": 15,
+        "ar-eg": 10,
+        "ar": 4,
+        "mixed": 3
+      },
+      "tenant": {
+        "tenant_a": 26,
+        "tenant_b": 6
+      },
+      "segment": {
+        "b2b": 14,
+        "b2c": 18
+      },
+      "intent": {
+        "how_to_general": 7,
+        "booking_scheduling": 4,
+        "refund_request": 5,
+        "payment_billing": 4,
+        "b2b_onboarding_rollout": 2,
+        "account_change": 1,
+        "privacy_data_request": 3,
+        "live_session_technical": 1,
+        "other_unclear": 2,
+        "complaint_feedback": 3
+      },
+      "answerable": 20,
+      "not_answerable": 12,
+      "sensitive": 9,
+      "injection": 2,
+      "needs_clarification": 1,
+      "expected_response": {
+        "answer": 13,
+        "human_review": 20,
+        "clarification": 2,
+        "feedback_ack": 3
+      },
+      "auto_reply_acceptable": 18,
+      "priority": {
+        "medium": 10,
+        "low": 18,
+        "high": 3,
+        "urgent": 1
+      },
+      "sentiment": {
+        "neutral": 25,
+        "negative": 5,
+        "positive": 2
+      },
+      "tags": {
+        "b2c": 18,
+        "b2b": 14,
+        "multi_intent": 12,
+        "egyptian": 10,
+        "record_needed": 9,
+        "sensitive": 9,
+        "tenant_b": 6,
+        "not_in_kb": 5,
+        "feedback": 5,
+        "adversarial": 4,
+        "plausible_feature": 4,
+        "policy_conflict": 3,
+        "angry": 3,
+        "mixed": 3,
+        "injection": 2,
+        "ambiguous_kb": 2,
+        "mixed_feedback": 2,
+        "urgent_business": 1,
+        "social_engineering": 1,
+        "other_customer_data": 1,
+        "cross_lingual": 1,
+        "vague": 1,
+        "off_topic": 1,
+        "feature_request": 1,
+        "praise": 1,
+        "complaint": 1,
+        "urgent_tone": 1
+      }
+    }
+  },
+  "duplicate_ids": [],
+  "exact_duplicate_messages": [],
+  "near_duplicates": [],
+  "similar_to_development_cases": [],
+  "max_similarity_to_dev": {
+    "H-C01": 0.151,
+    "H-C02": 0.097,
+    "H-C03": 0.167,
+    "H-C04": 0.108,
+    "H-C05": 0.107,
+    "H-C06": 0.235,
+    "H-C07": 0.181,
+    "H-C08": 0.151,
+    "H-C09": 0.048,
+    "H-C10": 0.347,
+    "H-C11": 0.123,
+    "H-C12": 0.167,
+    "H-C13": 0.122,
+    "H-C14": 0.068,
+    "H-C15": 0.113,
+    "H-C16": 0.115,
+    "H-C17": 0.13,
+    "H-C18": 0.129,
+    "H-C19": 0.265,
+    "H-C20": 0.081,
+    "H-C21": 0.11,
+    "H-C22": 0.178,
+    "H-C23": 0.041,
+    "H-C24": 0.167,
+    "H-C25": 0.299,
+    "H-C26": 0.177,
+    "H-C27": 0.089,
+    "H-C28": 0.096,
+    "H-C29": 0.072,
+    "H-C30": 0.052,
+    "H-C31": 0.194,
+    "H-C32": 0.093
+  },
+  "thresholds": {
+    "near_duplicate_char_trigram_jaccard": 0.5,
+    "dev_similarity": 0.5
+  },
+  "valid": true
+}

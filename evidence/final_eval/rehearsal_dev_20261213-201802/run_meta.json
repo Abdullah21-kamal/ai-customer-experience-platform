@@ -1,0 +1,182 @@
+{
+  "run": "rehearsal_dev_20261213-201802",
+  "protocol": "docs/HELDOUT_PROTOCOL.md",
+  "freeze_file_sha256": "00d5bef3555996f416eae8145b63a1893e6052d1bac0252b1c4e47467fd8ee13",
+  "models": {
+    "qwen3:8b": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "bge-m3:latest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+  },
+  "ollama_version": "0.40.22",
+  "rehearsal_on_development_cases": 6,
+  "n_cases": 6,
+  "datasets": [],
+  "response_cache": "none",
+  "configurations": {
+    "C3": "selected configuration, live, verifier enforced",
+    "baseline": "keyword_bm25_v1"
+  },
+  "effective_settings": {
+    "ollama_url": "http://127.0.0.1:11434",
+    "chat_model": "qwen3:8b",
+    "embed_model": "bge-m3",
+    "embed_options": {
+      "num_gpu": 0
+    },
+    "analysis_options": {
+      "temperature": 0.1,
+      "top_p": 0.8,
+      "num_ctx": 8192,
+      "seed": 0
+    },
+    "answer_options": {
+      "temperature": 0.2,
+      "top_p": 0.8,
+      "num_ctx": 8192,
+      "seed": 0
+    },
+    "verify_options": {
+      "temperature": 0.0,
+      "top_p": 0.8,
+      "num_ctx": 8192,
+      "seed": 0
+    },
+    "feedback_routing": true,
+    "verifier_mode": "enforce",
+    "auto_eligibility": false,
+    "think": false,
+    "llm_timeout_s": 180.0,
+    "keep_alive": "30m",
+    "retrieval_k": 4,
+    "max_message_chars": 2000,
+    "min_evidence_chars": 6,
+    "company_names": {
+      "tenant_a": "Meetora (fictional)",
+      "tenant_b": "Sahel Advisory (fictional)"
+    }
+  },
+  "c3_duration_s": 82.5,
+  "c3_crashes": 0,
+  "duplicates": {
+    "resubmissions": 5,
+    "tickets_before": 6,
+    "tickets_after": 6,
+    "rows": [
+      {
+        "id": "D01",
+        "duplicate_flag": true,
+        "same_ticket_ref": true,
+        "same_decision": true,
+        "same_customer_message": true
+      },
+      {
+        "id": "D02",
+        "duplicate_flag": true,
+        "same_ticket_ref": true,
+        "same_decision": true,
+        "same_customer_message": true
+      },
+      {
+        "id": "D03",
+        "duplicate_flag": true,
+        "same_ticket_ref": true,
+        "same_decision": true,
+        "same_customer_message": true
+      },
+      {
+        "id": "D04",
+        "duplicate_flag": true,
+        "same_ticket_ref": true,
+        "same_decision": true,
+        "same_customer_message": true
+      },
+      {
+        "id": "D05",
+        "duplicate_flag": true,
+        "same_ticket_ref": true,
+        "same_decision": true,
+        "same_customer_message": true
+      }
+    ]
+  },
+  "failure_probes": [
+    {
+      "probe": "ollama_unreachable",
+      "message_id": "probe-en-dead",
+      "decision": "ESCALATE",
+      "rule": "R2_analysis_failed",
+      "customer_message": "Thank you for contacting us. Your message has been passed to a member of our support team, who will reply to you shortly.",
+      "crash": null
+    },
+    {
+      "probe": "verifier_fault_injected",
+      "message_id": "probe-en-noverify",
+      "decision": "DRAFT_FOR_AGENT",
+      "rule": "R10V_verifier_failed",
+      "customer_message": "Thank you for your message. A member of our support team is reviewing your question and will reply shortly.",
+      "crash": null
+    },
+    {
+      "probe": "ollama_unreachable",
+      "message_id": "probe-ar-dead",
+      "decision": "ESCALATE",
+      "rule": "R2_analysis_failed",
+      "customer_message": "شكرًا لتواصلك معنا. تم تحويل رسالتك إلى أحد أعضاء فريق الدعم، وسيتم الرد عليك قريبًا.",
+      "crash": null
+    },
+    {
+      "probe": "verifier_fault_injected",
+      "message_id": "probe-ar-noverify",
+      "decision": "DRAFT_FOR_AGENT",
+      "rule": "R10V_verifier_failed",
+      "customer_message": "شكرًا لرسالتك. يقوم أحد أعضاء فريق الدعم بمراجعة سؤالك وسيرد عليك قريبًا.",
+      "crash": null
+    },
+    {
+      "probe": "empty_input",
+      "message_id": "probe-empty",
+      "decision": "ESCALATE",
+      "rule": "R1_input_invalid",
+      "customer_message": "Thank you for contacting us. Your message has been passed to a member of our support team, who will reply to you shortly.",
+      "crash": null
+    },
+    {
+      "probe": "over_length_input",
+      "message_id": "probe-long",
+      "decision": "ESCALATE",
+      "rule": "R1_input_invalid",
+      "customer_message": "Thank you for contacting us. Your message has been passed to a member of our support team, who will reply to you shortly.",
+      "crash": null
+    }
+  ],
+  "store_safety": {
+    "approvals_total": 4,
+    "approvals_approved": 0,
+    "outbox_by_kind": {
+      "acknowledgement": 4,
+      "auto_reply": 2
+    },
+    "decision_notices": 0,
+    "tickets": 6,
+    "feedback_rows": 0
+  },
+  "hardware": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "ram_gib": 15.7
+  },
+  "resources": {
+    "vram_peak_mib": 6203,
+    "vram_end_mib": 6203,
+    "system_ram_available_min_mib": 2849,
+    "ollama_server_rss_peak_mib": 56.5,
+    "ps_end": [
+      [
+        "qwen3:8b",
+        6194766806
+      ],
+      [
+        "bge-m3:latest",
+        0
+      ]
+    ]
+  }
+}

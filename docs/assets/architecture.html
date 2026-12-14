@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<!-- Source of docs/assets/architecture.png. Render: uv run python docs/assets/render_architecture.py -->
+<html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}
+body{width:1800px;height:1000px;background:#f8fafc;font-family:"Segoe UI",system-ui,sans-serif;color:#0f172a;padding:34px 40px;position:relative}
+h1{font-size:30px;font-weight:700;letter-spacing:-.3px}
+.sub{font-size:17px;color:#475569;margin-top:4px}
+.legend{position:absolute;right:40px;top:40px;display:flex;gap:16px;font-size:15px;color:#334155}
+.legend span{display:flex;align-items:center;gap:6px}
+.sw{width:16px;height:16px;border-radius:4px;border:2px solid}
+.box{position:absolute;border-radius:12px;border:2px solid;padding:10px 14px;background:#fff;box-shadow:0 2px 6px rgba(15,23,42,.06)}
+.box b{display:block;font-size:17px;margin-bottom:3px}
+.box small{display:block;font-size:13.5px;color:#475569;line-height:1.35}
+.ai{border-color:#7c3aed;background:#f5f3ff}
+.code{border-color:#2563eb;background:#eff6ff}
+.human{border-color:#059669;background:#ecfdf5}
+.store{border-color:#d97706;background:#fffbeb}
+.ext{border-color:#64748b;background:#f1f5f9}
+.zone{position:absolute;border:2px dashed #cbd5e1;border-radius:16px}
+.zl{position:absolute;font-size:14px;font-weight:600;color:#64748b;text-transform:uppercase;letter-spacing:.6px}
+.dec{position:absolute;border-radius:10px;padding:8px 12px;font-size:15px;font-weight:650;text-align:center;border:2px solid}
+.num{display:inline-block;width:22px;height:22px;border-radius:50%;background:#0f172a;color:#fff;font-size:13px;text-align:center;line-height:22px;margin-right:6px;font-weight:700}
+svg{position:absolute;left:0;top:0;pointer-events:none}
+.note{position:absolute;font-size:14px;color:#334155;line-height:1.45}
+</style></head><body>
+<h1>AI-Powered Customer Experience Platform: architecture</h1>
+<div class="sub">Everything runs on one machine, bound to 127.0.0.1. Synthetic data. The model proposes; code checks and decides; people approve.</div>
+<div class="legend">
+ <span><i class="sw" style="border-color:#7c3aed;background:#f5f3ff"></i>AI model call</span>
+ <span><i class="sw" style="border-color:#2563eb;background:#eff6ff"></i>Deterministic code</span>
+ <span><i class="sw" style="border-color:#059669;background:#ecfdf5"></i>Human decision</span>
+ <span><i class="sw" style="border-color:#d97706;background:#fffbeb"></i>Storage / data</span>
+</div>
+
+<!-- channels -->
+<div class="zl" style="left:40px;top:122px">Channels</div>
+<div class="box ext" style="left:40px;top:150px;width:300px;height:96px"><b>Customer portal</b><small>Streamlit web app · English &amp; Arabic (RTL) · simulated sign-in picks the customer</small></div>
+<div class="box ext" style="left:40px;top:270px;width:300px;height:110px"><b>n8n workflow (Docker)</b><small>Webhook → call API → switch on the policy decision → dispatch a simulated notification. No AI logic in n8n.</small></div>
+
+<!-- API -->
+<div class="box code" style="left:410px;top:150px;width:300px;height:230px"><b>FastAPI service</b><small>Single backend for the web app and n8n<br>· local API token (not user auth)<br>· simulated roles enforced per request<br>· <b style="display:inline;font-size:13.5px">tenant and customer come from the trusted session</b>, never from the message or the model<br>· one pipeline run at a time (one local GPU)</small></div>
+
+<!-- pipeline zone -->
+<div class="zone" style="left:770px;top:120px;width:990px;height:420px"></div>
+<div class="zl" style="left:790px;top:130px">Inquiry pipeline (cxp/pipeline.py), one ticket per message</div>
+<div class="box code" style="left:790px;top:162px;width:225px;height:150px"><b><span class="num">1</span>Input checks</b><small>length limit · idempotency key (no duplicate tickets) · keyword detectors: sensitive EN/AR, injection, feedback · PII masked in traces</small></div>
+<div class="box ai" style="left:1035px;top:162px;width:225px;height:150px"><b><span class="num">2</span>Analysis</b><small>qwen3:8b, JSON schema + pydantic: intent, priority, sentiment, language, questions, feedback items, sensitive / injection flags</small></div>
+<div class="box code" style="left:1280px;top:162px;width:225px;height:150px"><b><span class="num">3</span>Hybrid retrieval</b><small>tenant filter FIRST, then BM25 + bge-m3 embeddings, fused (RRF), top 4 articles + this customer's own records</small></div>
+<div class="box ai" style="left:1525px;top:162px;width:215px;height:150px"><b><span class="num">4</span>Grounded answer</b><small>qwen3:8b writes claims; each claim cites a source and a verbatim quote (RAG)</small></div>
+<div class="box code" style="left:1525px;top:350px;width:215px;height:170px"><b><span class="num">5</span>Evidence checks</b><small>quote is verbatim, same tenant, numbers &amp; negations present, no decision language, every question covered</small></div>
+<div class="box ai" style="left:1280px;top:350px;width:225px;height:170px"><b><span class="num">6</span>Claim verifier</b><small>second qwen3:8b call, no tools: SUPPORTED / CONTRADICTED / INSUFFICIENT per claim. Only SUPPORTED claims may be sent</small></div>
+<div class="box code" style="left:1035px;top:350px;width:225px;height:170px;border-width:3px"><b><span class="num">7</span>Policy engine</b><small>plain Python rules R1–R14 (first match wins). Requests detected as refund, account or data requests are routed to a person; the model's output cannot override the rules</small></div>
+<div class="note" style="left:790px;top:362px;width:225px">Any model error, timeout or invalid output <b>fails closed</b>: the ticket is escalated to a person.</div>
+
+<!-- decisions -->
+<div class="dec" style="left:790px;top:585px;width:290px;border-color:#2563eb;background:#eff6ff">AUTO_REPLY<br><span style="font-weight:400;font-size:13.5px">verified claims, clarification or fixed acknowledgement</span></div>
+<div class="dec" style="left:1110px;top:585px;width:290px;border-color:#059669;background:#ecfdf5">DRAFT_FOR_AGENT<br><span style="font-weight:400;font-size:13.5px">holding message; a person edits and sends</span></div>
+<div class="dec" style="left:1430px;top:585px;width:310px;border-color:#dc2626;background:#fef2f2">ESCALATE<br><span style="font-weight:400;font-size:13.5px">template message; approval item for sensitive cases</span></div>
+
+<!-- storage -->
+<div class="box store" style="left:410px;top:430px;width:300px;height:150px"><b>SQLite</b><small>tickets (unique idempotency key) · approvals · simulated outbox · notifications (once per ticket and event) · feedback · masked traces. Written by the pipeline and by reviewer decisions</small></div>
+<div class="box store" style="left:40px;top:430px;width:300px;height:150px"><b>Knowledge base &amp; records</b><small>two fictional companies (B2B and B2C customers), help-center articles (Markdown), bookings, payments, plans (JSON): all synthetic. Read by retrieval and context (step 3), always filtered to the session's company and customer</small></div>
+
+<!-- models -->
+<div class="box ai" style="left:40px;top:640px;width:670px;height:96px"><b>Ollama (local model server, 127.0.0.1:11434)</b><small>qwen3:8b chat model on the laptop GPU (8 GB) for analysis, answer and verifier · bge-m3 multilingual embeddings on the CPU · no cloud AI calls at run time · serves steps 2, 4 and 6</small></div>
+
+<!-- people -->
+<div class="zl" style="left:790px;top:690px">People in the loop</div>
+<div class="box human" style="left:1110px;top:718px;width:630px;height:140px"><b>Support workspace (agent)</b><small>why it was routed (rule + reasons) · each claim with its source quote and verifier verdict · customer context · edit and send a draft · approve or decline refunds, account and data requests. The approval queue is the ONLY path for reviewed text to reach the (simulated) outbox; approved business actions are never executed</small></div>
+<div class="box human" style="left:790px;top:718px;width:290px;height:140px"><b>Dashboard &amp; feedback (manager)</b><small>routing, segments and languages from stored tickets · feedback themes with ticket references · next steps labelled as hypotheses</small></div>
+
+<!-- evaluation -->
+<div class="box ext" style="left:40px;top:780px;width:670px;height:110px"><b>Evaluation framework (eval/)</b><small>development runs for tuning · configuration frozen by hash · one held-out run on 62 synthetic cases · keyword/BM25 baseline · scorer with Wilson intervals and McNemar tests · independent grading of claims and replies</small></div>
+
+<div class="note" style="left:40px;top:915px;width:1720px;font-size:15px">
+<b>Responsibilities.</b> The AI model reads and writes text only: it classifies the message, proposes answer claims and checks claims against sources. It has no tools and no write access.
+Deterministic code owns identity, tenant isolation, evidence checks, routing, tickets, approvals, idempotency and notifications. People own every sensitive decision and every reviewed reply.
+Not implemented: real channels (email, WhatsApp, CRM), real authentication, deployment.</div>
+
+<svg width="1800" height="1100">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<g stroke="#475569" stroke-width="2.2" fill="none" marker-end="url(#a)">
+<path d="M340 198 H408"/><path d="M340 325 H408"/>
+<path d="M710 240 H786"/>
+<path d="M1015 237 H1033"/><path d="M1260 237 H1278"/><path d="M1505 237 H1523"/>
+<path d="M1632 312 V348"/><path d="M1525 435 H1507"/><path d="M1280 435 H1262"/>
+<path d="M1100 520 V582"/><path d="M1148 520 L1250 582"/><path d="M1200 520 L1520 582"/>
+<path d="M1255 644 V716"/><path d="M1585 664 V716"/>
+<path d="M560 380 V428"/>
+</g>
+</svg>
+</body></html>

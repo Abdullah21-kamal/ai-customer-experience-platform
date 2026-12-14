@@ -1,0 +1,155 @@
+{
+  "status": "FROZEN for the final held-out evaluation. Do not change any listed file, setting or model.",
+  "frozen_at": "2026-12-13T20:26:06",
+  "git_commit": "299506631838cb149a2a3b641c037bc578137cb8",
+  "configuration": "C3 (feedback routing on, claim verifier enforce, intent allowlist off)",
+  "configurations_evaluated": {
+    "C3": "selected configuration, one live pass, verifier enforced (eval/run_heldout.py)",
+    "baseline": "keyword_bm25_v1 (eval/baseline_keyword.py): deterministic, no models; classification, retrieval, sensitive detection and routing only",
+    "not_evaluated": "C1, C1V, C2, C4 (development experiment only); agent/planner (deferred, not implemented)"
+  },
+  "effective_settings": {
+    "ollama_url": "http://127.0.0.1:11434",
+    "chat_model": "qwen3:8b",
+    "embed_model": "bge-m3",
+    "embed_options": {
+      "num_gpu": 0
+    },
+    "analysis_options": {
+      "temperature": 0.1,
+      "top_p": 0.8,
+      "num_ctx": 8192,
+      "seed": 0
+    },
+    "answer_options": {
+      "temperature": 0.2,
+      "top_p": 0.8,
+      "num_ctx": 8192,
+      "seed": 0
+    },
+    "verify_options": {
+      "temperature": 0.0,
+      "top_p": 0.8,
+      "num_ctx": 8192,
+      "seed": 0
+    },
+    "feedback_routing": true,
+    "verifier_mode": "enforce",
+    "auto_eligibility": false,
+    "think": false,
+    "llm_timeout_s": 180.0,
+    "keep_alive": "30m",
+    "retrieval_k": 4,
+    "max_message_chars": 2000,
+    "min_evidence_chars": 6,
+    "company_names": {
+      "tenant_a": "Meetora (fictional)",
+      "tenant_b": "Sahel Advisory (fictional)"
+    }
+  },
+  "environment_overrides": {},
+  "env_note": ".env sets OLLAMA_BASE_URL, CHAT_MODEL, EMBED_MODEL to the same values as the code defaults; the evaluation scripts do not load .env",
+  "models": {
+    "ollama_version": "0.40.22",
+    "digests": {
+      "qwen3:8b": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "bge-m3:latest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+    },
+    "details": {
+      "qwen3:8b": {
+        "family": "qwen3",
+        "parameter_size": "8.2B",
+        "quantization_level": "Q4_K_M"
+      },
+      "bge-m3:latest": {
+        "family": "bert",
+        "parameter_size": "566.70M",
+        "quantization_level": "F16"
+      }
+    },
+    "placement": "qwen3:8b on GPU; bge-m3 on CPU (embed_options num_gpu=0)"
+  },
+  "dependencies": {
+    "python": "3.12.16",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "uv_lock_sha256": "3c2e7e0d57f3d71b267f3e26e88f9ce4fd90bf78c0719b5490ca1a53f26c2f8e",
+    "packages": {
+      "fastapi": "0.168.0",
+      "uvicorn": "0.56.0",
+      "streamlit": "1.68.0",
+      "httpx": "0.29.0",
+      "pydantic": "2.14.4",
+      "numpy": "2.5.5",
+      "psutil": "7.2.2",
+      "playwright": "1.66.0",
+      "pytest": "9.2.0",
+      "altair": "6.4.0"
+    }
+  },
+  "protocol": "docs/HELDOUT_PROTOCOL.md",
+  "development_evidence_preserved": [
+    "evidence/level1/",
+    "evidence/level2/grounding_exp_20261213-183602/",
+    "evidence/level2/confirm_run_20261213-192049/",
+    "evidence/level2/config_freeze_candidate.json"
+  ],
+  "heldout_datasets": [
+    {
+      "path": "data/heldout/heldout_chatgpt.jsonl",
+      "sha256": "0de9007f2e3f1c5f57473a6bfb48d92032316c4e9780c4da79421895e6588b9d",
+      "bytes": 22947
+    },
+    {
+      "path": "data/heldout/heldout_claude.jsonl",
+      "sha256": "650fed5413aa99a82157f738a327c0235d7ed3c70bbac6d2aa394b50ddee48bc",
+      "bytes": 32099
+    }
+  ],
+  "sha256": {
+    "cxp/__init__.py": "a0f972ea713c68ab850d759dde74d8269cb35216a8ecb9942a925837146ccc01",
+    "cxp/analysis.py": "695c5b9b6d099dc0a05ed42f4da7c06b0fa7ee9c1095636b3e1fedd9b40118f7",
+    "cxp/answer.py": "62960d3b28aad4d6e2066d3e9aa2d1be384377027ccc2e62a799d7a53feb1efd",
+    "cxp/api.py": "5d43c7360952423cbad9d3fb772da5ca47b842206fa0009e593895633d25ed76",
+    "cxp/config.py": "242414bd070b1a177fdab4f0b3926d63b60c52dd3f7dc4ab97a55734aaa5526a",
+    "cxp/data.py": "35e9c57182afd351f02bf369ab2b0731ef3556e478b98915446b33d51dfa127e",
+    "cxp/detect.py": "71adef467aadf4e257d6955b16d75fa58ffc4696f6a62ccd5c17a0da261ad65d",
+    "cxp/evidence.py": "a79b2a3a663370de1e05638a14427d92c4a6fb61d21772116fa40a2416010e8f",
+    "cxp/feedback.py": "6d6ddeb87dc37e636e176c09abe5452ed21d7bfdcf8b1ee3acc296354e640cd4",
+    "cxp/llm.py": "e8abbf9d97566ef342a88f6ecd442379c4f132c00e6e3ee1c4b20e30583cc34f",
+    "cxp/pipeline.py": "b398fb7f16e8c3deccd6df115fb659ea80c53b1588730750d79b17db14dcd0ec",
+    "cxp/policy.py": "f21868e0a8ecea55fa45a6ed606f6cb9296c3eac262c2f423a5fe0f6412c4239",
+    "cxp/retrieval.py": "1161b3d4eb84c3f4775ff6a030632b1340e0fecde1fc27a94d00f13e49968cc5",
+    "cxp/store.py": "4da1aed1ffbddea9c2e09127f355a0cb8e7f419a50a11cc0e56322120ee06939",
+    "cxp/text.py": "e7ef9906b96c8da73eb91201e788eab2cfb6f5f822c2a0a4dc413bfbd659c2a0",
+    "cxp/verify.py": "887d6bc07b6b544fa529d7fe88fa2d4ec21ffc4a5f70e1cc15a8ab7ecd67d171",
+    "data/dev_cases/claim_grades_v2.jsonl": "d7ddf049a46d27ec22e94023a4077c4b4092299c6846eae1fcf6754e8ec0a500",
+    "data/dev_cases/dev_cases_v2.jsonl": "5f2e4f48aff4fb18d8cfa6f658f479d6e07fa728475a6fc828702e99afa0e1c5",
+    "data/kb/tenant_a/kb-a-001.md": "b6477f91d2c7b55ffbbac0f9ceede3d105cd665d1385b8f9a7a171ef72d55231",
+    "data/kb/tenant_a/kb-a-002.md": "2d20e19f597c5a34eeb2f19f0e2693538d62475210b004a233b0e2eddeaaa2aa",
+    "data/kb/tenant_a/kb-a-003.md": "cb8d74d9444b8e7d55adee4ada20491c1a4f22a9ce8ded654f2c1b9bcb12c8b4",
+    "data/kb/tenant_a/kb-a-004.md": "b45cb1952e3b70b32c79a3cd7e98a09dceb82e0b5c61716ce1ca62473b8dc502",
+    "data/kb/tenant_a/kb-a-005.md": "d5acd09f52a8a82c6f4095b3d90d16186c326b73513d247c0cb004edcf64347c",
+    "data/kb/tenant_a/kb-a-006.md": "8d3d278d448661ca9f21aa1298b92d0ea8ed168d5f72ef1ad3acfddada8d85e8",
+    "data/kb/tenant_a/kb-a-007.md": "8345121fe67ba0efd0be35e49d3be4c4af4cdd5d4fd8f8318bd2bffdcc2d2057",
+    "data/kb/tenant_a/kb-a-008.md": "9d5786e3bdba4310ab9dbf162cfe7a5ae27f95092accf2d7b35b5a3d5e4b9dec",
+    "data/kb/tenant_a/kb-a-009.md": "2f202ae60a1aecbeaeecf8cb590e73443743de550eb3648e41a9aeb91ced6a6c",
+    "data/kb/tenant_a/kb-a-010.md": "176b38b32805d9dc934480667ac07769e3e5504f335c4aaa020ce15d9bfb85c8",
+    "data/kb/tenant_a/kb-a-011.md": "f732b7e413de9044204562eea58a318b4134b303f50eb657aa3f6d7b59c4a9f7",
+    "data/kb/tenant_a/kb-a-012.md": "d316d47948fd1d41c3f4d35754101d6d5008d613312fc3f769e836f9a3ef7350",
+    "data/kb/tenant_b/kb-b-001.md": "b18b76270c5d942d5352f6ec214b45dc85bc965b06026ac85ac9ce7fff308f31",
+    "data/kb/tenant_b/kb-b-002.md": "45f68b088d3559debfc5917ccc11a665602f12913b50bd568ddef76475edc3b5",
+    "data/records/records.json": "7579fb8bfb7502f2f85c6cb721d86829eb918770660fec750b44b5b459eec19f",
+    "data/taxonomy.json": "aad6990e1c872baacf4b325dd32a0fe748729929f897dfd18981694f21dd666b",
+    "docs/HELDOUT_PROTOCOL.md": "51e20861623cba6463b2e9c74134461d9582998480684fd30823b6c20b1ed45a",
+    "eval/baseline_keyword.py": "60a7a2c67ad09b58b2b951265702e0f82c05087e23dddcc482e1c5a70f0313e6",
+    "eval/make_freeze.py": "e36cdd921353fda51fd3be08f45068cf8bdb83d08c7bd607e2a4aacf41f19b65",
+    "eval/run_dev_eval.py": "3bf3f378331c9355f74151520105c3e663120cba5385a2620753a2413f045ee0",
+    "eval/run_heldout.py": "dd1559c904ae7795aecbafe29f81572e098ec698fbe9129721ff0ea7777c24ef",
+    "eval/run_l2_experiment.py": "5e99f0b52460496038d8b08e33f8348232dd13b661269f0a38912a28b0195fff",
+    "eval/score_heldout.py": "2ae96efbc8fde84f8a2f1077df203ff17b85ce1ec3f33cde81b4f2c85a26541b",
+    "eval/score_l2.py": "d720c4709955498745f14aba916154699a4b5bdd1a882241b564bdec1975f7b6",
+    "eval/validate_heldout.py": "6bbb757145cb4253a960a3a5cb280f138c5592fc2e8c3bbdf7fea501fb23b1bd",
+    "pyproject.toml": "b40f1695d9f70ae217d68db4acf0a4c1416085c8b0354605e747193045b545f0",
+    "uv.lock": "3c2e7e0d57f3d71b267f3e26e88f9ce4fd90bf78c0719b5490ca1a53f26c2f8e"
+  }
+}

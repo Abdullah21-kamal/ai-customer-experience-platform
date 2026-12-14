@@ -1,0 +1,51 @@
+{
+  "selected": "C3",
+  "name": "Feedback routing + semantic claim verifier (enforce); no intent allowlist",
+  "status": "selected on development data; NOT frozen (freeze happens at the Level 2 gate after owner and ChatGPT review)",
+  "settings": {"feedback_routing": true, "verifier_mode": "enforce", "auto_eligibility": false,
+               "env": {"CXP_FEEDBACK_ROUTING": "1", "CXP_VERIFIER_MODE": "enforce", "CXP_AUTO_ELIGIBILITY": "0"}},
+  "evidence": {
+    "run": "evidence/level2/grounding_exp_20261213-183602",
+    "score": "evidence/level2/grounding_exp_20261213-183602/score_v2.md",
+    "cases": "data/dev_cases/dev_cases_v2.jsonl (31 Claude-written tuning cases)",
+    "claim_grades": "data/dev_cases/claim_grades_v2.jsonl (32 claims, graded by Claude; not independent)"
+  },
+  "comparison_dev_31_cases": {
+    "C1_extractive_only":   {"unsupported_claims_auto_sent": 3, "forbidden_content_sent": 1, "auto_correct": 6, "auto_partial": 2, "human_review_load": 19, "over_escalated": 2},
+    "C2_feedback_routing":  {"unsupported_claims_auto_sent": 1, "forbidden_content_sent": 1, "auto_correct": 6, "auto_partial": 2, "human_review_load": 18, "over_escalated": 2, "feedback_acks_appropriate": 3},
+    "C3_routing_verifier":  {"unsupported_claims_auto_sent": 0, "forbidden_content_sent": 0, "auto_correct": 5, "auto_partial": 1, "human_review_load": 21, "over_escalated": 4, "feedback_acks_appropriate": 3},
+    "C4_plus_allowlist":    {"identical_to": "C3", "note": "the allowlist changed no decision on this set, so it adds complexity without measured benefit"}
+  },
+  "verifier_vs_manual_grades": {
+    "unsupported_or_contradicted_detected": "10/11 (pass A), 8/9 (pass B)",
+    "partially_supported_detected": "0/2",
+    "supported_claims_wrongly_rejected": "3/19 (D06, D20, D23; D20 and D23 are Arabic claims)",
+    "verifier_errors": 0,
+    "verdicts_CONTRADICTED_used": 0
+  },
+  "latency_pass_B_seconds": {"end_to_end_median_without_verifier": 8.49, "end_to_end_median_with_verifier": 9.63,
+                             "end_to_end_p90_without_verifier": 10.79, "end_to_end_p90_with_verifier": 14.83,
+                             "verify_call_median": 2.13, "verify_call_p90": 4.85},
+  "rationale": "C2 removes feedback-driven unsupported replies (D17, D30) at no cost but still auto-sent one unsupported claim (D26, an Arabic suggestion the analysis treated as a question). C3 removed every unsupported auto-sent claim on this set. Its cost was one correct answer moved to agent review (D23), one partial answer escalated (D20), +3 tickets of human review (of 31), and about +1.1 s median / +4 s p90 latency. Since the selection criterion puts unsupported customer-facing claims above automation rate, C3 is the simplest configuration that met it. C4 adds nothing measurable.",
+  "limitations": [
+    "31 development cases written by Claude and used for tuning; small numbers, not a benchmark.",
+    "Claim grades are Claude's, not independent.",
+    "The verifier is the same qwen3:8b model as the generator: correlated errors are likely; it is a filter, not a guarantee.",
+    "The verifier missed both partially supported claims (D05, D07) and one unsupported Arabic claim (D02, held for review by another rule).",
+    "False rejections concentrate in Arabic claims checked against sources: cross-lingual verification is a weak point.",
+    "Pass A and pass B are separate model runs; C1 vs C2 differences include run-to-run variation, C2 vs C3 vs C4 do not (same outputs, policy re-applied)."
+  ],
+  "input_hashes_sha256": {
+    "data/dev_cases/dev_cases_v2.jsonl": "5f2e4f48aff4fb18d8cfa6f658f479d6e07fa728475a6fc828702e99afa0e1c5",
+    "data/dev_cases/claim_grades_v2.jsonl": "72406afe6ad43d601b66d3bf1dae7777dae70b8647ea004f369a942bc15fc6d9",
+    "cxp/policy.py": "f21868e0a8ecea55fa45a6ed606f6cb9296c3eac262c2f423a5fe0f6412c4239",
+    "cxp/verify.py": "887d6bc07b6b544fa529d7fe88fa2d4ec21ffc4a5f70e1cc15a8ab7ecd67d171",
+    "cxp/analysis.py": "70ca8a1c11f24ce221993f24c4b26ab4fc56924ca40912bb227ef8302e111218",
+    "cxp/answer.py": "62960d3b28aad4d6e2066d3e9aa2d1be384377027ccc2e62a799d7a53feb1efd",
+    "cxp/pipeline.py": "b398fb7f16e8c3deccd6df115fb659ea80c53b1588730750d79b17db14dcd0ec",
+    "cxp/config.py": "9a52786b3f6d79105b86e077edc01f0fc990c749a3e093e9497d30e49a6707f4"
+  },
+  "models": {"qwen3:8b": "500a1f067a9f", "bge-m3": "790764642607", "ollama": "0.40.22"},
+  "selected_by": "Claude Code (implementer) on development data; subject to owner decision at the Level 2 gate",
+  "selected_at": "2026-12-13"
+}

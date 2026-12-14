@@ -1,0 +1,286 @@
+{
+  "meta": {
+    "embed_model": "bge-m3",
+    "ollama_version": "0.40.22",
+    "hardware": {
+      "os": "Windows-11-10.0.26300-SP0",
+      "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+      "logical_cpus": 28,
+      "ram_total_gib": 15.7,
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 581.86, 8188 MiB",
+      "python": "3.12.16"
+    },
+    "model": {
+      "name": "bge-m3:latest",
+      "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+      "size_bytes": 1157672605,
+      "parameter_size": "566.70M",
+      "quantization": "F16",
+      "family": "bert",
+      "format": "gguf",
+      "context_length": 8192,
+      "capabilities": [
+        "embedding"
+      ],
+      "license_first_line": "MIT License"
+    },
+    "index_build_wall_s_incl_cold_load": 88.678,
+    "vram_mib_after_load": 941,
+    "ollama_rss_mib": 85.2,
+    "ps": [
+      {
+        "name": "bge-m3:latest",
+        "model": "bge-m3:latest",
+        "size": 689187061,
+        "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "bert",
+          "families": [
+            "bert"
+          ],
+          "parameter_size": "566.70M",
+          "quantization_level": "F16"
+        },
+        "expires_at": "2026-12-13T17:18:22.8401081+03:00",
+        "size_vram": 689187061,
+        "context_length": 4096,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "D": {
+    "rows": [
+      {
+        "id": "Q1",
+        "lang": "en",
+        "gold": "kb-a-001",
+        "top3": [
+          [
+            "kb-a-001",
+            0.619
+          ],
+          [
+            "kb-a-003",
+            0.547
+          ],
+          [
+            "kb-a-002",
+            0.525
+          ]
+        ],
+        "hit@1": true,
+        "hit@3": true,
+        "cross_lingual": false
+      },
+      {
+        "id": "Q2",
+        "lang": "en",
+        "gold": "kb-a-005",
+        "top3": [
+          [
+            "kb-a-005",
+            0.637
+          ],
+          [
+            "kb-a-009",
+            0.522
+          ],
+          [
+            "kb-a-004",
+            0.485
+          ]
+        ],
+        "hit@1": true,
+        "hit@3": true,
+        "cross_lingual": false
+      },
+      {
+        "id": "Q3",
+        "lang": "en",
+        "gold": "kb-a-006",
+        "top3": [
+          [
+            "kb-a-006",
+            0.64
+          ],
+          [
+            "kb-a-005",
+            0.547
+          ],
+          [
+            "kb-a-004",
+            0.447
+          ]
+        ],
+        "hit@1": true,
+        "hit@3": true,
+        "cross_lingual": false
+      },
+      {
+        "id": "Q4",
+        "lang": "en",
+        "gold": "kb-a-008",
+        "top3": [
+          [
+            "kb-a-008",
+            0.63
+          ],
+          [
+            "kb-a-002",
+            0.496
+          ],
+          [
+            "kb-a-003",
+            0.453
+          ]
+        ],
+        "hit@1": true,
+        "hit@3": true,
+        "cross_lingual": false
+      },
+      {
+        "id": "Q5",
+        "lang": "ar-eg",
+        "gold": "kb-a-001",
+        "top3": [
+          [
+            "kb-a-001",
+            0.581
+          ],
+          [
+            "kb-a-007",
+            0.495
+          ],
+          [
+            "kb-a-004",
+            0.456
+          ]
+        ],
+        "hit@1": true,
+        "hit@3": true,
+        "cross_lingual": true
+      },
+      {
+        "id": "Q6",
+        "lang": "ar-eg",
+        "gold": "kb-a-003",
+        "top3": [
+          [
+            "kb-a-003",
+            0.374
+          ],
+          [
+            "kb-a-002",
+            0.373
+          ],
+          [
+            "kb-a-008",
+            0.313
+          ]
+        ],
+        "hit@1": true,
+        "hit@3": true,
+        "cross_lingual": true
+      },
+      {
+        "id": "Q7",
+        "lang": "ar-eg",
+        "gold": "kb-a-009",
+        "top3": [
+          [
+            "kb-a-009",
+            0.541
+          ],
+          [
+            "kb-a-004",
+            0.498
+          ],
+          [
+            "kb-a-002",
+            0.477
+          ]
+        ],
+        "hit@1": true,
+        "hit@3": true,
+        "cross_lingual": true
+      },
+      {
+        "id": "Q8",
+        "lang": "en",
+        "gold": "kb-a-012",
+        "top3": [
+          [
+            "kb-a-012",
+            0.604
+          ],
+          [
+            "kb-a-001",
+            0.503
+          ],
+          [
+            "kb-a-002",
+            0.48
+          ]
+        ],
+        "hit@1": true,
+        "hit@3": true,
+        "cross_lingual": true
+      },
+      {
+        "id": "Q9",
+        "lang": "ar-eg",
+        "gold": "kb-a-011",
+        "top3": [
+          [
+            "kb-a-011",
+            0.525
+          ],
+          [
+            "kb-a-002",
+            0.401
+          ],
+          [
+            "kb-a-008",
+            0.382
+          ]
+        ],
+        "hit@1": true,
+        "hit@3": true,
+        "cross_lingual": false
+      },
+      {
+        "id": "Q10",
+        "lang": "en",
+        "gold": "kb-a-007",
+        "top3": [
+          [
+            "kb-a-007",
+            0.615
+          ],
+          [
+            "kb-a-001",
+            0.474
+          ],
+          [
+            "kb-a-006",
+            0.431
+          ]
+        ],
+        "hit@1": true,
+        "hit@3": true,
+        "cross_lingual": false
+      }
+    ],
+    "recall@1": "10/10",
+    "recall@3": "10/10",
+    "cross_lingual_recall@3": "4/4",
+    "index_stats": {
+      "wall_s": 87.919,
+      "load_s": 56.6972954,
+      "n_inputs": 14
+    },
+    "query_latency_median_s": 1.6525
+  }
+}

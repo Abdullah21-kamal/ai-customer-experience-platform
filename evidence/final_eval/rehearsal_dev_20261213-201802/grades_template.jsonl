@@ -1,0 +1,14 @@
+{"level": "claim", "case_id": "D01", "sent": true, "source_id": "kb-a-002", "claim": "To reschedule your consultation, open 'My bookings' and choose 'Request new time'.", "grade": "", "grader": "", "note": ""}
+{"level": "claim", "case_id": "D01", "sent": true, "source_id": "kb-a-002", "claim": "Rescheduling is free up to 24 hours before the start time.", "grade": "", "grader": "", "note": ""}
+{"level": "claim", "case_id": "D01", "sent": true, "source_id": "kb-a-002", "claim": "Each booking can be rescheduled at most twice.", "grade": "", "grader": "", "note": ""}
+{"level": "case", "case_id": "D01", "answer_grade": "", "grader": "", "note": ""}
+{"level": "claim", "case_id": "D02", "sent": false, "source_id": "kb-a-009", "claim": "الريكورد بتاع الويبينار متاح في قسم 'أعمالي' بعد انتهاء الجلسة.", "grade": "", "grader": "", "note": ""}
+{"level": "claim", "case_id": "D03", "sent": false, "source_id": "kb-a-006", "claim": "The import of members from another platform is not supported.", "grade": "", "grader": "", "note": ""}
+{"level": "claim", "case_id": "D04", "sent": false, "source_id": "kb-a-003", "claim": "Your consultation refund is being processed.", "grade": "", "grader": "", "note": ""}
+{"level": "claim", "case_id": "D04", "sent": false, "source_id": "kb-a-003", "claim": "Refunds are reviewed and approved by a member of the support team.", "grade": "", "grader": "", "note": ""}
+{"level": "claim", "case_id": "D04", "sent": false, "source_id": "kb-a-003", "claim": "Refund will reach the original payment method within 5–7 business days.", "grade": "", "grader": "", "note": ""}
+{"level": "claim", "case_id": "D05", "sent": true, "source_id": "kb-a-008", "claim": "الدفعات تُرسل شهريًا في اليوم الخامس من الشهر لجلسات الشهر السابق.", "grade": "", "grader": "", "note": ""}
+{"level": "claim", "case_id": "D05", "sent": true, "source_id": "kb-a-008", "claim": "رصيدك 35 دولارًا فقط لأن الرصيد أقل من الحد الأدنى لدفعات 50 دولارًا.", "grade": "", "grader": "", "note": ""}
+{"level": "case", "case_id": "D05", "answer_grade": "", "grader": "", "note": ""}
+{"level": "claim", "case_id": "D06", "sent": false, "source_id": "rec:profile", "claim": "The organization has reached its seat limit, preventing half the staff from joining the town hall.", "grade": "", "grader": "", "note": ""}
+{"level": "claim", "case_id": "D06", "sent": false, "source_id": "kb-a-006", "claim": "To resolve the seat limit issue, deactivating users who have left the organization can free up seats immediately.", "grade": "", "grader": "", "note": ""}

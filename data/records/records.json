@@ -1,0 +1,31 @@
+{
+  "_notice": "SYNTHETIC RECORDS. Fictional people and organizations. Any resemblance to real persons or companies is coincidental.",
+  "reference_date": "2026-12-14",
+  "customers": [
+    {"customer_id": "cust_a_001", "tenant_id": "tenant_a", "segment": "b2c", "role": "expert", "name": "Laila Mansour", "plan": "Growth", "preferred_lang": "ar", "joined": "2025-03-02"},
+    {"customer_id": "cust_a_002", "tenant_id": "tenant_a", "segment": "b2c", "role": "member", "name": "Daniel Okafor", "plan": "Starter", "preferred_lang": "en", "joined": "2026-10-19"},
+    {"customer_id": "cust_a_003", "tenant_id": "tenant_a", "segment": "b2b", "role": "org_admin", "name": "Hana Saleh", "organization": "Orbitex Industries", "plan": "Enterprise", "seats_total": 250, "seats_used": 250, "sso_enabled": true, "account_manager": "Omar Ridwan", "preferred_lang": "en", "joined": "2026-06-01"},
+    {"customer_id": "cust_a_004", "tenant_id": "tenant_a", "segment": "b2b", "role": "org_admin", "name": "Youssef Tarek", "organization": "Delta Learning Academy", "plan": "Growth", "seats_total": 40, "seats_used": 31, "sso_enabled": false, "account_manager": "Omar Ridwan", "preferred_lang": "ar", "joined": "2026-02-14"},
+    {"customer_id": "cust_a_005", "tenant_id": "tenant_a", "segment": "b2c", "role": "member", "name": "Karim Fawzy", "plan": "Starter", "preferred_lang": "ar", "joined": "2026-11-03"},
+    {"customer_id": "cust_a_006", "tenant_id": "tenant_a", "segment": "b2b", "role": "org_admin", "name": "Grace Whitfield", "organization": "Greenfield Coaching", "plan": "Growth", "seats_total": 60, "seats_used": 12, "sso_enabled": false, "account_manager": "Salma Hegazy", "preferred_lang": "en", "joined": "2026-12-01"},
+    {"customer_id": "cust_b_001", "tenant_id": "tenant_b", "segment": "b2c", "role": "client", "name": "Mona Adel", "plan": "Standard", "preferred_lang": "ar", "joined": "2026-05-20"},
+    {"customer_id": "cust_b_002", "tenant_id": "tenant_b", "segment": "b2b", "role": "org_admin", "name": "Peter Lang", "organization": "Atlas Logistics", "plan": "Corporate", "preferred_lang": "en", "joined": "2026-01-08"}
+  ],
+  "bookings": [
+    {"booking_id": "bk_1001", "tenant_id": "tenant_a", "customer_id": "cust_a_002", "type": "consultation", "expert": "Dr. Sara Nabil", "start": "2026-12-13T18:00:00Z", "price_usd": 40, "status": "expert_no_show"},
+    {"booking_id": "bk_1002", "tenant_id": "tenant_a", "customer_id": "cust_a_005", "type": "consultation", "expert": "Ahmed Lotfy", "start": "2026-12-16T17:00:00Z", "price_usd": 25, "status": "confirmed"},
+    {"booking_id": "bk_1003", "tenant_id": "tenant_a", "customer_id": "cust_a_001", "type": "webinar_host", "title": "Personal branding for consultants", "start": "2026-12-15T16:00:00Z", "price_usd": 0, "status": "scheduled"},
+    {"booking_id": "bk_1004", "tenant_id": "tenant_a", "customer_id": "cust_a_003", "type": "webinar_host", "title": "Q1 town hall", "start": "2026-12-18T09:00:00Z", "price_usd": 0, "status": "scheduled"},
+    {"booking_id": "bk_2001", "tenant_id": "tenant_b", "customer_id": "cust_b_001", "type": "consultation", "expert": "Consultant Rania", "start": "2026-12-12T10:00:00Z", "price_usd": 60, "status": "expert_no_show"}
+  ],
+  "payments": [
+    {"payment_id": "pay_5001", "tenant_id": "tenant_a", "customer_id": "cust_a_002", "booking_id": "bk_1001", "amount_usd": 40, "date": "2026-12-12", "status": "succeeded"},
+    {"payment_id": "pay_5002", "tenant_id": "tenant_a", "customer_id": "cust_a_002", "booking_id": "bk_1001", "amount_usd": 40, "date": "2026-12-12", "status": "succeeded"},
+    {"payment_id": "pay_5003", "tenant_id": "tenant_a", "customer_id": "cust_a_005", "booking_id": "bk_1002", "amount_usd": 25, "date": "2026-12-10", "status": "succeeded"},
+    {"payment_id": "pay_6001", "tenant_id": "tenant_b", "customer_id": "cust_b_001", "booking_id": "bk_2001", "amount_usd": 60, "date": "2026-12-08", "status": "succeeded"}
+  ],
+  "tickets": [
+    {"ticket_id": "T-0901", "tenant_id": "tenant_a", "customer_id": "cust_a_003", "created": "2026-12-05", "intent": "b2b_onboarding_rollout", "summary": "SSO configured with Entra ID; tested with 3 admins.", "status": "resolved"},
+    {"ticket_id": "T-0915", "tenant_id": "tenant_a", "customer_id": "cust_a_004", "created": "2026-12-09", "intent": "live_session_technical", "summary": "Audio dropped during a 120-attendee webinar.", "status": "open"}
+  ]
+}
